@@ -1,6 +1,6 @@
 # Consulting Skills for Copilot
 
-> Agent Skills for consultants, built for Microsoft Copilot agents and compatible with GitHub Copilot and Claude, packaged in layers (base, specialty, industry, geography) to fit an 8-skill agent. 28 skills: agile transformation (maturity assessment, operating model design, retrospectives, planning, backlog, metrics, coaching, regulated-industry checks), core consulting (knowledge-base-first, engagement manager orchestrating specialist agents, executive communication, stakeholders, workshops, proposals, steering reports) and management consulting (problem solving, quantitative analysis, strategy, AI, pricing, deals, cost and org design, transformation delivery, industry primers, case interview prep) and UK geography context. Apache 2.0. Based on claude-skill-management-consultant-B1 by DogInfantry.
+> Agent Skills for consultants, built for Microsoft Copilot agents and compatible with GitHub Copilot and Claude, packaged in layers (base, specialty, industry, geography) to fit an 8-skill agent. 29 skills: agile transformation (maturity assessment, operating model design, retrospectives, planning, backlog, metrics, coaching, regulated-industry checks), core consulting (knowledge-base-first, engagement manager orchestrating specialist agents, executive communication, stakeholders, workshops, proposals, steering reports, independent quality review) and management consulting (problem solving, quantitative analysis, strategy, AI, pricing, deals, cost and org design, transformation delivery, industry primers, case interview prep) and UK geography context. Apache 2.0. Based on claude-skill-management-consultant-B1 by DogInfantry.
 
 ## Core
 
@@ -13,6 +13,7 @@
 
 ## Optional
 
+- [Skill map](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/docs/skill-map.md): Stages, handoffs and where shared rules live
 - [Evals](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/docs/evals.md): Routing and behaviour checks
 - [Frameworks](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/docs/frameworks.md): Consulting frameworks quick reference
 - [CONTRIBUTING](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/CONTRIBUTING.md): Rules every skill must meet

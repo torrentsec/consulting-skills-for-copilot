@@ -20,7 +20,7 @@ This pack bundles 1 skill as playbooks.
 
 | Playbook | Use when | File |
 |---|---|---|
-| transformation-delivery | Delivering large transformation programmes: programme architecture and workstreams, transformation office and PMO, implementation and 100-day plans, governance, dependency management, benefits registers and realisation tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register, or planning implementation. Not for the status report itself (use steering-report-writer) or agile operating-model design (use operating-model-designer). | `references/playbook-transformation-delivery.md` |
+| transformation-delivery | Delivering large transformation programmes: programme architecture, transformation office and PMO, 100-day plans, governance, dependencies and benefits tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register, or planning implementation. Not for status reports (use steering-report-writer), agile operating models (use operating-model-designer) or coordinating our own engagement (use engagement-manager). | `references/playbook-transformation-delivery.md` |
 
 ## Reference files
 

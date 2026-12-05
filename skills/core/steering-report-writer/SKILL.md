@@ -1,6 +1,6 @@
 ---
 name: steering-report-writer
-description: Writes steering committee packs, weekly/monthly status reports, sponsor updates and RAID summaries for transformation programmes, with honest RAG status and clear decisions requested. Use when the user needs a steerco paper, status update, programme report, sponsor email or RAID log summary. Do not use for proposals (use proposals-and-commercials) or thought-leadership articles.
+description: Writes steering committee packs, weekly/monthly status reports, sponsor updates and RAID summaries for transformation programmes, with honest RAG status and clear decisions requested. Use when the user needs a steerco paper, status update, programme report, sponsor email or RAID log summary. Not for proposals (use proposals-and-commercials) or one-off board papers and storylines (use executive-communication).
 ---
 
 # Steering report writer
@@ -36,6 +36,8 @@ Outcomes:              measure | baseline | target | current | change since last
 Top risks and issues:  type | description | impact | likelihood | mitigation | owner | date   (max 5)
 Next period:           3–5 activities
 ```
+
+**Before it leaves the team:** hand the finished draft to **quality-review**, ideally in a separate reviewer agent or a new conversation given only the draft, the brief and the sources.
 
 **What good looks like:** `references/example-steering-report-writer.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 

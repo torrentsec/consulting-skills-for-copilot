@@ -1,6 +1,6 @@
 # Playbook: problem-solving-and-structuring
 
-> Use when: Hypothesis-driven problem solving for business problems: framing the problem statement, MECE issue trees, frameworks, Day 1 answers, prioritisation, synthesis and recommendations, decisions under uncertainty, and turning insight into action. Use when the user brings an unstructured business problem, asks for a framework or issue tree, needs to structure analysis, or wants a recommendation. Not for case-interview practice drills (use case-interview-prep).
+> Use when: Hypothesis-driven problem solving for business problems: problem statements, MECE issue trees, frameworks, Day 1 answers, synthesis and recommendations, decisions under uncertainty, and insight into action. Use when the user brings an unstructured business problem, asks for a framework or issue tree, needs to structure analysis, or wants a recommendation. Not for case-interview practice (use case-interview-prep) or working out the numbers (use quantitative-analysis).
 
 # Problem solving and structuring
 
@@ -37,10 +37,10 @@ State assumptions and test their sensitivity; use ranges, not point estimates; s
 **What good looks like:** `references/problem-solving-and-structuring-part-8.md` (section "Source file: example-problem-solving-and-structuring.md") works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
-- Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
-- Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
-- Sanity-check arithmetic before presenting it.
-- Lead with the answer (see **executive-communication** (in the **base-communication-and-stakeholders** pack)).
+- Check every issue tree for MECE: no overlapping branches, no missing ones.
+- A framework is a starting point, not the answer; adapt it to the client's question.
+- Every recommendation needs evidence and a "now what"; synthesis, not a summary of the analysis.
+- Say which hypothesis you tried to kill and what would change your mind.
 
 For the complete original operating model (five markers of elite consulting, the stress absorber principle, the demand archetypes, and the detailed steps), see `references/problem-solving-and-structuring-part-7.md` (section "Source file: consulting-operating-model.md").
 

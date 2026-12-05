@@ -1,6 +1,6 @@
 # Consulting Skills for Copilot
 
-**Consulting skills for Microsoft Copilot agents, packaged in layers.** Every agent gets the same base packs; you add one specialty, one industry and one geography. 28 skills, bundled into 15 packs, that plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
+**Consulting skills for Microsoft Copilot agents, packaged in layers.** Every agent gets the same base packs; you add one specialty, one industry and one geography. 29 skills, bundled into 15 packs, that plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
 
 > Based on [claude-skill-management-consultant-B1](https://github.com/DogInfantry/claude-skill-management-consultant-B1) by DogInfantry. This fork restructures that knowledge base into Copilot-sized skills and adds an agile transformation suite. See `NOTICE`.
 
@@ -47,6 +47,7 @@ Use packs for layered agents and wherever the 8-skill limit applies. Use individ
 | [`executive-communication`](skills/core/executive-communication/SKILL.md) | Pyramid principle, exec summaries, storylines, board papers | 12 |
 | [`knowledge-base-first`](skills/core/knowledge-base-first/SKILL.md) | Search your firm's own material first, cite it, flag gaps | 1 |
 | [`proposals-and-commercials`](skills/core/proposals-and-commercials/SKILL.md) | Proposals, RFP responses, SoWs, pricing and scope control | 10 |
+| [`quality-review`](skills/core/quality-review/SKILL.md) | Independent pre-release review: findings, severity and a release verdict | 2 |
 | [`steering-report-writer`](skills/core/steering-report-writer/SKILL.md) | Steerco packs and status reports with honest RAG | 1 |
 | [`workshop-designer`](skills/core/workshop-designer/SKILL.md) | Facilitator-ready workshop agendas and methods | 3 |
 
@@ -100,8 +101,8 @@ The `scripts/` folder is for the repository's own maintenance. GitHub runs those
 ## Repo layout
 
 ```
-skills/            the source: 28 individual skills
-├── core/          7 skills any consultant uses
+skills/            the source: 29 individual skills
+├── core/          8 skills any consultant uses
 ├── agile/         8 agile and transformation skills
 ├── consulting/   12 management consulting skills
 └── geo/           1 geography skill (UK)
@@ -116,7 +117,7 @@ packs/             generated layered packs (don't edit by hand)
 copilot/
 ├── instructions-template.md   agent instructions to paste into Copilot
 └── agents/                    how to build a layered agent, and an engagement-manager agent
-docs/              install guide, evals, frameworks and case-study guides
+docs/              install guide, skill map, evals, frameworks and case-study guides
 examples/          demo deliverables (PDF, Excel, HTML) and eval fixtures; not part of any skill
 scripts/           validate_skills.py, eval_routing.py (routing tests), check_provenance.py, build_packs.py; GitHub runs them, and they are not needed to use the skills
 ```

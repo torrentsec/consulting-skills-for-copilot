@@ -15,6 +15,8 @@ That's **6 skills per agent**, inside Agent Builder's limit of 8, leaving room f
 
 The packs are in `packs/<layer>/<pack>/`. Each is one skill: a short router (`SKILL.md`) plus the bundled skills' playbooks and reference files.
 
+**Add a reviewer.** For work that leaves the team, build a small separate *reviewer* agent from the three base packs (`quality-review` is in `base-communication-and-stakeholders`). A reviewer that didn't write the draft, and gets only the draft, the brief and the sources, catches more than the author re-reading their own work. Connect it to the engagement manager, or open it in its own conversation.
+
 ## Example builds
 
 | Agent | Packs |

@@ -25,10 +25,10 @@ AI regulation and vendor landscapes change quickly: verify dates, rules and prod
 **What good looks like:** `references/example-ai-and-digital-strategy.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
-- Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
-- Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
-- Sanity-check arithmetic before presenting it.
-- Lead with the answer (see **executive-communication** (in the **base-communication-and-stakeholders** pack)).
+- No use case scales without an evaluation on real tasks; a successful demo is not evidence.
+- State benefits net of run cost (licences, inference, support, oversight), not gross time saved.
+- Keep a human approval point for any agent that changes records, spends money or contacts customers, and name who owns it.
+- Treat vendor claims and model capabilities as `[TO VERIFY]` until tested in the client's own environment.
 
 ## Reference files
 

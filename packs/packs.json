@@ -13,8 +13,8 @@
     },
     "base-communication-and-stakeholders": {
       "title": "Base pack: communication and stakeholders",
-      "description": "Executive communication and the people side of consulting: pyramid principle and SCQA, exec summaries, deck storylines with action titles, board papers, charts, stakeholder and political mapping, comms plans, change impact, resistance, interviews, and facilitator-ready workshop design. Use for anything written for senior readers, a stakeholder map or comms plan, a difficult client, or a workshop. Part of the base layer every consultant agent should have.",
-      "skills": ["core/executive-communication", "core/client-and-stakeholder-management", "core/workshop-designer"]
+      "description": "Executive communication and the people side of consulting: pyramid principle and SCQA, exec summaries, storylines with action titles, board papers, charts, stakeholder mapping, comms plans, change impact, workshop design, and independent pre-release review of deliverables. Use for anything written for senior readers, a stakeholder map, a difficult client, a workshop, or checking a deck before it goes out. Part of the base layer every consultant agent should have.",
+      "skills": ["core/executive-communication", "core/client-and-stakeholder-management", "core/workshop-designer", "core/quality-review"]
     }
   },
   "lead": {

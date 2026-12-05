@@ -1,6 +1,6 @@
 # Playbook: quantitative-analysis
 
-> Use when: Quantitative and qualitative analysis for consulting work: market sizing and guesstimates, unit economics, financial diagnostics, business statistics, NPV and capital budgeting, interview coding and theme analysis, SQL for analysts, process mining and quantitative risk. Use when the user needs numbers worked out, a market sized, a model or analysis designed, survey or interview data analysed, or an estimate sanity-checked. Not for chart design (use executive-communication).
+> Use when: Quantitative and qualitative analysis for consulting work: market sizing, unit economics, financial diagnostics, statistics, NPV, interview coding and themes, SQL, process mining and quantitative risk. Use when the user needs numbers worked out, a market sized, a model or analysis designed, survey or interview data analysed, or an estimate sanity-checked. Not for chart design (use executive-communication) or framing the problem (use problem-solving-and-structuring).
 
 # Quantitative analysis
 
@@ -23,10 +23,10 @@ Lead with the number and what it means for the decision. Then the equation spine
 **What good looks like:** `references/quantitative-analysis-part-6.md` (section "Source file: example-quantitative-analysis.md") works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
-- Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
-- Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
-- Sanity-check arithmetic before presenting it.
-- Lead with the answer (see **executive-communication** (in the **base-communication-and-stakeholders** pack)).
+- Show the equation before the numbers, and units on every figure.
+- Give a range (low/base/high) and the two or three sensitivities that move it most.
+- Cross-check every headline number by a second method or benchmark, and say how far apart they are.
+- Analyse the user's data when they supply it; never replace it with estimates.
 
 ## Reference files
 

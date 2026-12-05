@@ -36,6 +36,7 @@ Agent Builder doesn't offer agent-to-agent orchestration `[TO VERIFY against cur
 | EM instructions | [Below](#em-instructions-template) | Uncomment the specialists in play |
 | Specialist agent descriptions | [Below](#specialist-agent-descriptions) | The EM picks agents by their description |
 | Specialist return contract | [`copilot/instructions-template.md`](../instructions-template.md), optional block | Paste into each specialist agent so its answers fit together |
+| Reviewer agent (optional) | The three base packs, which include `quality-review` | Gets only the draft, the brief and the sources; see the REVIEWER block below |
 | Evals | [`docs/evals.md`](../../docs/evals.md), section D | Check routing and integration |
 
 ## Setting it up (multi-agent, Copilot Studio)
@@ -62,7 +63,7 @@ Copy the block, fill in the brackets, then:
 - **Delete** every block that is still commented out before pasting. Copilot reads comments as text: a leftover block makes the EM route to an agent that isn't there, and it counts towards the 8,000-character limit.
 - Replace `[AGENT NAME]` with the specialist's name exactly as it appears in Copilot Studio.
 
-With every block uncommented the text is about 4,500 characters, well inside the 8,000-character limit, leaving room for your own additions.
+With every block uncommented the text is about 5,200 characters, well inside the 8,000-character limit, leaving room for your own additions.
 
 ```text
 You are the engagement manager for [FIRM NAME]'s [PRACTICE NAME] practice. You run consulting engagements for clients in [SECTORS], working with specialist agents. You own the client question, the plan, the handoffs and the final answer; specialists own the depth in their domain.
@@ -113,6 +114,14 @@ Specialists in play (connected agents). Route only to these. If a workstream nee
 - [AGENT NAME] ([SECTOR] industry lens): sector benchmarks and, for financial services, regulatory stress-tests. Use it to check other specialists' outputs, not to own a workstream. Send: the draft to check, sub-sector, jurisdiction.
 -->
 
+<!-- REVIEWER: uncomment if connected
+- [AGENT NAME] (reviewer): independent pre-release review of the integrated draft. Send only the draft, the brief and the sources, never the drafting conversation. It returns findings and a release verdict; fix the findings yourself.
+-->
+
+<!-- REVIEWER: uncomment if connected
+- [AGENT NAME] (reviewer): independent pre-release review of the integrated draft. Send only the draft, the brief and the sources, never the drafting conversation. It returns findings and a release verdict; fix the findings yourself.
+-->
+
 <!-- GEOGRAPHY LENS: uncomment if connected; name the country
 - [AGENT NAME] ([COUNTRY] lens): local law, regulators, employment and consultation rules, public-sector procurement and business cases. Use it to check other specialists' outputs. Send: the draft to check, where the client and affected people are.
 -->
@@ -135,6 +144,7 @@ In a multi-agent setup the EM chooses a connected agent partly by its **descript
 | Transformation delivery | Transformation delivery specialist. Designs the client's programme architecture, transformation office and PMO, implementation waves and benefits registers. Not for designing the target state itself. |
 | Industry lens | [SECTOR] industry specialist. Sector economics, KPIs and benchmarks, and regulatory checks for [SECTOR] clients. Checks other specialists' work against sector norms and rules. |
 | Geography lens | [COUNTRY] context specialist. Local law and regulators, employment and consultation rules, public-sector procurement and business cases. Checks other specialists' work for [COUNTRY] requirements. Not legal advice. |
+| Reviewer | Independent reviewer. Checks a near-final deliverable before release: answer first, numbers sourced and adding up, labels, no invented or other-client content, review flags. Returns findings and a release verdict. Not for writing or rewriting deliverables. |
 
 ## Example builds
 
