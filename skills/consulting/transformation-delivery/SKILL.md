@@ -1,6 +1,6 @@
 ---
 name: transformation-delivery
-description: Delivering large transformation programmes: programme architecture and workstreams, transformation office and PMO, implementation and 100-day plans, governance, dependency management, benefits registers and realisation tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register, or planning implementation. Not for the status report itself (use steering-report-writer) or agile operating-model design (use operating-model-designer).
+description: Delivering large transformation programmes: programme architecture, transformation office and PMO, 100-day plans, governance, dependencies and benefits tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register, or planning implementation. Not for status reports (use steering-report-writer), agile operating models (use operating-model-designer) or coordinating our own engagement (use engagement-manager).
 ---
 
 # Transformation delivery
@@ -23,10 +23,10 @@ description: Delivering large transformation programmes: programme architecture 
 **What good looks like:** `references/example-transformation-delivery.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
-- Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
-- Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
-- Sanity-check arithmetic before presenting it.
-- Lead with the answer (see **executive-communication**).
+- Lock benefit baselines with Finance before tracking starts; a benefit without a baseline is not counted.
+- Each workstream has one accountable owner; shared ownership is no ownership.
+- Report status as it is; don't let activity milestones stand in for outcomes.
+- Make dependencies explicit, with an owner and a date for each.
 
 ## Reference files
 

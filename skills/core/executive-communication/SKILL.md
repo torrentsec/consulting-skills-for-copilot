@@ -1,6 +1,6 @@
 ---
 name: executive-communication
-description: Structures and writes executive communication: pyramid principle and SCQA, exec summaries, deck storylines with action titles, board papers, emails to senior clients, chart choice, and handling tough questions in the room. Use to make something more executive, tighten a storyline, write action titles or an exec summary, prepare a board paper or rehearse hostile Q&A. Not for recurring status or steerco reports (use steering-report-writer) or workshop design (use workshop-designer).
+description: Structures and writes executive communication: pyramid principle and SCQA, exec summaries, deck storylines with action titles, board papers, emails to senior clients, chart choice, and handling tough questions in the room. Use to make something more executive, tighten a storyline, write an exec summary or board paper, or rehearse hostile Q&A. Not for status or steerco reports (use steering-report-writer), workshops (use workshop-designer) or a pre-release error check (use quality-review).
 ---
 
 # Executive communication
@@ -44,6 +44,8 @@ If the host can create Office files, build them from the structure above; if not
 - Ends with a clear ask or next step?
 
 For a compact version of this method, including the article format, see `references/pyramid-writing-quick-guide.md`.
+
+**Before it leaves the team:** hand the finished draft to **quality-review**, ideally in a separate reviewer agent or a new conversation given only the draft, the brief and the sources.
 
 **What good looks like:** `references/example-executive-communication.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 

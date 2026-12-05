@@ -23,10 +23,10 @@ For ESG or climate content, check that disclosure rules and dates are current; t
 **What good looks like:** `references/example-strategy-and-corporate-agenda.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
-- Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
-- Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
-- Sanity-check arithmetic before presenting it.
-- Lead with the answer (see **executive-communication**).
+- Options must be genuinely different choices, not one preferred option and two straw men.
+- For every option, state what would have to be true and the signals that would show it isn't.
+- Name the decision, who takes it and by when; strategy without a decision is commentary.
+- Date ESG, climate-disclosure and regulatory statements and mark them `[TO VERIFY]` if not checked.
 
 ## Reference files
 

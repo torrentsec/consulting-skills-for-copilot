@@ -22,6 +22,8 @@ The rules are the strictest common denominator of the platforms' published limit
 Routing and currency checks (skipped with --packs, because generated packs differ):
   - (warning) the description has a "Not for ... (use <other-skill>)" clause naming another
     skill, so neighbouring skills don't compete for the same request
+  - (warning) SKILL.md doesn't restate a shared rule that lives once in the agent instructions
+    (AGENTS.md, copilot/instructions-template.md); skills keep only rules specific to them
   - (warning) every reference file carries a "> Last reviewed: YYYY-MM" line, or
     "> Last reviewed: not yet"; dates older than 18 months are flagged as stale
 
@@ -41,6 +43,13 @@ FILE_RE = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
 EXCLUSION_RE = re.compile(r"\b(not for|not use|don't use|do not use)\b", re.I)
 REVIEW_RE = re.compile(r"^> Last reviewed: (\d{4})-(\d{2})\b|^> Last reviewed: not yet\b", re.M)
 STALE_MONTHS = 18
+# Shared rules live once in AGENTS.md and copilot/instructions-template.md (separation of concerns).
+SHARED_RULES = [
+    "Label invented or example figures",
+    "Name the source of any benchmark, statistic or case you use",
+    "Sanity-check arithmetic before presenting it",
+    "Lead with the answer (see **executive-communication**)",
+]
 
 
 def frontmatter(text):
@@ -64,6 +73,10 @@ def months_since(year, month, today=None):
 
 def check_routing_and_currency(skill, tag, desc, all_names, warnings, unreviewed):
     """Warnings that keep routing sharp and dated content honest (skills/ only)."""
+    body = (skill / "SKILL.md").read_text(encoding="utf-8")
+    for rule in SHARED_RULES:
+        if rule in body:
+            warnings.append(f"{tag}: SKILL.md restates the shared rule '{rule}'; it lives in AGENTS.md and the agent instructions, so keep only skill-specific rules")
     others = [n for n in all_names if n != skill.name and re.search(r"\b" + re.escape(n) + r"\b", desc)]
     if not EXCLUSION_RE.search(desc) or not others:
         warnings.append(f"{tag}: description should end with a 'Not for ... (use <other-skill>)' clause naming the skill to use instead")

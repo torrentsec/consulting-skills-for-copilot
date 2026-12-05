@@ -24,6 +24,8 @@ Proposals win when they show the consultant understands this client's problem, o
 
 Mid-engagement scope changes: `references/scope-creep-advanced-governance.md`. Negotiation: `references/negotiation-practitioner.md`.
 
+**Before it leaves the team:** hand the finished draft to **quality-review**, ideally in a separate reviewer agent or a new conversation given only the draft, the brief and the sources.
+
 **What good looks like:** `references/example-proposals-and-commercials.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules

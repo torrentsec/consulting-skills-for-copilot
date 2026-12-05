@@ -1,6 +1,6 @@
 # Agile Consultant Skill Suite
 
-> 27 Agent Skills for consultants, built for Microsoft Copilot agents and compatible with GitHub Copilot and Claude: agile transformation (maturity assessment, operating model design, retrospectives, planning, backlog, metrics, coaching, regulated-industry checks), core consulting (knowledge-base-first, engagement manager orchestrating specialist agents, executive communication, stakeholders, workshops, proposals, steering reports) and management consulting (problem solving, quantitative analysis, strategy, AI, pricing, deals, cost and org design, transformation delivery, industry primers, case interview prep). Apache 2.0. Based on claude-skill-management-consultant-B1 by DogInfantry.
+> 28 Agent Skills for consultants, built for Microsoft Copilot agents and compatible with GitHub Copilot and Claude: agile transformation (maturity assessment, operating model design, retrospectives, planning, backlog, metrics, coaching, regulated-industry checks), core consulting (knowledge-base-first, engagement manager orchestrating specialist agents, executive communication, stakeholders, workshops, proposals, steering reports, independent quality review) and management consulting (problem solving, quantitative analysis, strategy, AI, pricing, deals, cost and org design, transformation delivery, industry primers, case interview prep). Apache 2.0. Based on claude-skill-management-consultant-B1 by DogInfantry.
 
 ## Core
 
@@ -11,6 +11,7 @@
 
 ## Optional
 
+- [Skill map](https://github.com/torrentsec/agile-consultant-skill-suite/blob/main/docs/skill-map.md): Stages, handoffs and where shared rules live
 - [Evals](https://github.com/torrentsec/agile-consultant-skill-suite/blob/main/docs/evals.md): Routing and behaviour checks
 - [Frameworks](https://github.com/torrentsec/agile-consultant-skill-suite/blob/main/docs/frameworks.md): Consulting frameworks quick reference
 - [CONTRIBUTING](https://github.com/torrentsec/agile-consultant-skill-suite/blob/main/CONTRIBUTING.md): Rules every skill must meet
