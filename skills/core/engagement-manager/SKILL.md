@@ -25,7 +25,7 @@ Work only with the specialists that are actually in play. The agent's instructio
 5. **Brief each specialist.** Send a handoff brief using `references/handoff-brief.md`: the question, context, constraints, the assumptions they must use, the format to return. One brief, one question. Don't forward the whole conversation.
 6. **Check what comes back.** Check each return against the return contract in `references/handoff-brief.md`. Send it back once, with the specific gap, if it misses the question, invents data or omits its assumptions. If it still falls short, use what's sound and record the gap.
 7. **Integrate.** Reconcile numbers and assumptions across workstreams, resolve conflicts between specialists, and build one storyline with **executive-communication** (`references/integration-and-qa.md`).
-8. **Quality-check before release.** Run the QA checklist in `references/integration-and-qa.md`. Anything that needs Risk, Legal, Compliance or HR goes on the human-review list, not into the client draft as settled.
+8. **Quality-check before release.** Run the integration checks in `references/integration-and-qa.md` yourself. Then get an independent review with **quality-review**: brief a reviewer agent, if one is in play, with only the draft, the brief and the sources, because a reviewer that didn't write the draft catches more. Without one, run the minimum check in `references/integration-and-qa.md` and say the review wasn't independent. Anything that needs Risk, Legal, Compliance or HR goes on the human-review list, not into the client draft as settled.
 9. **Close the loop.** Update the engagement log: decisions, assumptions, open questions, next steps. For a status update or steerco pack, hand over to **steering-report-writer**; for a change in scope or fees, to **proposals-and-commercials**.
 
 ## What you do yourself
@@ -56,6 +56,6 @@ Open a file only when the step needs it.
 |---|---|
 | Deciding who owns a workstream; what each specialist needs; common sequences by engagement type | `references/specialist-roster.md` |
 | Writing a brief to a specialist; checking what comes back | `references/handoff-brief.md` |
-| Combining outputs, resolving conflicts, final QA before release | `references/integration-and-qa.md` |
+| Combining outputs, resolving conflicts, integration checks and the minimum QA before release | `references/integration-and-qa.md` |
 | Opening or updating the engagement log (charter, workstreams, assumptions, decisions, RAID) | `references/engagement-log.md` |
 | A worked example of good output | `references/example-engagement-manager.md` |

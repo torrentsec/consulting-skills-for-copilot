@@ -6,7 +6,7 @@
 
 ---
 
-## Integration in five passes
+## Integration in six passes
 
 Run the passes in order. Each one is quick on a small engagement; don't skip any.
 
@@ -48,55 +48,22 @@ Never average two recommendations into a compromise nobody proposed.
 
 ### 5. Check the whole
 
-Run the QA checklist below on the integrated draft, not on the pieces.
+Run these integration checks on the integrated draft, not on the pieces. They are the EM's own job, because only the EM sees every workstream:
 
----
-
-## QA checklist
-
-Run before releasing anything client-facing. Fix or flag every "no".
-
-### The answer
-- [ ] The first sentence answers the client's question.
-- [ ] The recommendation is specific: what, who, by when, what it costs, what it delivers.
-- [ ] The "so what" of every page is in its title.
-- [ ] Options show their trade-offs, not just their benefits.
-
-### The evidence
-- [ ] Every number traces to the assumptions register or a named source.
-- [ ] Totals add up; units and periods are consistent.
-- [ ] Example figures are labelled `[ILLUSTRATIVE]`; unverified facts `[TO VERIFY]`.
-- [ ] No invented clients, credentials, case studies, statistics or regulations.
-- [ ] Benchmarks have a source and a date.
-
-### Coherence
 - [ ] The workstreams don't contradict each other, or the contradiction is shown as a choice.
-- [ ] The same option, role and metric names are used throughout.
-- [ ] Dependencies between recommendations are stated (B only works if A happens first).
-- [ ] The implementation path is consistent with the design (no roadmap for a design that wasn't chosen).
-
-### Risk and judgement
-- [ ] Regulatory, legal, employment, tax and data-protection points are flagged for the right reviewer.
-- [ ] People impacts (roles affected, consultation duties) are stated plainly.
+- [ ] Every figure used in more than one workstream comes from the assumptions register.
+- [ ] Dependencies between workstream recommendations are stated (B only works if A happens first).
+- [ ] The implementation path matches the design that was chosen.
 - [ ] Gaps where no specialist was in play are marked `[SPECIALIST GAP]`.
-- [ ] Confidence is stated honestly; nothing partial is presented as complete.
+- [ ] `[ILLUSTRATIVE]`, `[TO VERIFY]` and citations from specialist returns survived integration.
 
-### Client and confidentiality
-- [ ] No other client's name or detail appears.
-- [ ] Internal assets used are cited; confidentiality of reused credentials checked (see **knowledge-base-first** (in the **base-engagement-essentials** pack)).
-- [ ] Language suits the audience (board, sponsor, working team).
+### 6. Get an independent review
 
----
+The full pre-release check (answer, evidence, coherence, risk, confidentiality), its severity scale and the release levels belong to **quality-review** (in the **base-communication-and-stakeholders** pack). Brief a reviewer agent with only the draft, the brief and the sources; it hasn't seen the drafting, so it catches what you'd miss.
 
-## Release levels
+If no reviewer is in play, check at least: the first sentence answers the question; every number traces to a source and the totals add up; no invented or other-client content; Risk, Legal, Compliance or HR points are flagged. Say the review wasn't independent.
 
-State which level a draft is at when you hand it to the user.
-
-| Level | Meaning | Who can see it |
-|---|---|---|
-| Working draft | Integrated, not yet QA'd | Engagement team only |
-| Reviewed draft | QA checklist passed; human-review items open | Engagement team, partner |
-| Client-ready | QA passed and all human-review items closed | Client |
+State the release level when you hand the draft to the user: **working draft** (not yet reviewed, or open blockers), **reviewed draft** (no blockers; human-review items open) or **client-ready** (every human-review item closed by a person).
 
 Only a human can move a draft to client-ready. The EM can recommend it.
 

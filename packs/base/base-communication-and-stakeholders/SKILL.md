@@ -1,13 +1,13 @@
 ---
 name: base-communication-and-stakeholders
-description: Executive communication and the people side of consulting: pyramid principle and SCQA, exec summaries, deck storylines with action titles, board papers, charts, stakeholder and political mapping, comms plans, change impact, resistance, interviews, and facilitator-ready workshop design. Use for anything written for senior readers, a stakeholder map or comms plan, a difficult client, or a workshop. Part of the base layer every consultant agent should have.
+description: Executive communication and the people side of consulting: pyramid principle and SCQA, exec summaries, storylines with action titles, board papers, charts, stakeholder mapping, comms plans, change impact, workshop design, and independent pre-release review of deliverables. Use for anything written for senior readers, a stakeholder map, a difficult client, a workshop, or checking a deck before it goes out. Part of the base layer every consultant agent should have.
 ---
 
 # Base pack: communication and stakeholders
 
 <!-- Generated automatically from skills/ on main. Edit the source skills, not this file. -->
 
-This pack bundles 3 skills as playbooks.
+This pack bundles 4 skills as playbooks.
 
 ## How to use this pack
 
@@ -20,9 +20,10 @@ This pack bundles 3 skills as playbooks.
 
 | Playbook | Use when | File |
 |---|---|---|
-| executive-communication | Structures and writes executive communication: pyramid principle and SCQA, exec summaries, deck storylines with action titles, board papers, emails to senior clients, chart choice, and handling tough questions in the room. Use to make something more executive, tighten a storyline, write action titles or an exec summary, prepare a board paper or rehearse hostile Q&A. Not for recurring status or steerco reports (use steering-report-writer) or workshop design (use workshop-designer). | `references/playbook-executive-communication.md` |
+| executive-communication | Structures and writes executive communication: pyramid principle and SCQA, exec summaries, deck storylines with action titles, board papers, emails to senior clients, chart choice, and handling tough questions in the room. Use to make something more executive, tighten a storyline, write an exec summary or board paper, or rehearse hostile Q&A. Not for status or steerco reports (use steering-report-writer), workshops (use workshop-designer) or a pre-release error check (use quality-review). | `references/playbook-executive-communication.md` |
 | client-and-stakeholder-management | Maps and manages clients and stakeholders: power/interest and political mapping, stance gaps, engagement and communications plans, change impact, resistance, pre-wiring hard messages, stakeholder interviews and primary research, managing up. Use when the user asks for a stakeholder map, comms plan, change impact assessment, interview guide, or help with a difficult client or sponsor. Not for writing the status report itself (use steering-report-writer). | `references/playbook-client-and-stakeholder-management.md` |
 | workshop-designer | Designs client workshops end to end — objectives, agenda with timings, facilitation methods, materials, pre-reads, roles and follow-up. Use when the user is preparing a workshop, offsite, kickoff, planning event, design sprint, training session or leadership session. Do not use for routine team retrospectives (use retrospective-facilitator). | `references/playbook-workshop-designer.md` |
+| quality-review | Independently reviews a near-final deliverable (deck, report, proposal, model, email) before it leaves the team: answer first, every number sourced and adding up, labels present, nothing invented, confidentiality and specialist-review flags in place. Returns findings and a release verdict, not a rewrite. Use for "review this before it goes out", "check this deck", "red-team this". Not for rewriting a storyline (use executive-communication) or writing status reports (use steering-report-writer). | `references/playbook-quality-review.md` |
 
 ## Reference files
 
@@ -45,6 +46,7 @@ Open only the file (and, in a combined file, only the section) the playbook step
 | `references/client-and-stakeholder-management-part-6.md` | agile-transformation-stakeholders.md, example-client-and-stakeholder-management.md (from client-and-stakeholder-management) | agile-transformation-stakeholders.md: Stakeholder planning for agile transformations, with common stakeholder patterns (middle managers, Risk, Finance, HR, sponsors); example-client-and-stakeholder-management.md: A worked example of good output |
 | `references/workshop-designer-part-1.md` | methods.md, workshop-facilitation.md (from workshop-designer) | methods.md: Facilitation method library by purpose, group size and time; workshop-facilitation.md: Workshop facilitation, design, group dynamics |
 | `references/workshop-designer-part-2.md` | situation-room-facilitation.md, example-workshop-designer.md (from workshop-designer) | situation-room-facilitation.md: Crisis decision-making facilitation, 7-phase arc, situation room under time pressure; example-workshop-designer.md: A worked example of good output |
+| `references/quality-review-references.md` | checklist.md, example-quality-review.md (from quality-review) | checklist.md: Running the full check; severity scale; release levels; example-quality-review.md: A worked example of good output |
 
 ## Layers
 

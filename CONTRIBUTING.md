@@ -40,6 +40,22 @@ These are the strictest common limits across Microsoft Copilot, GitHub Copilot a
 
 The validator **warns** (and CI shows the warning) when a description has no "Not for … (use X)" clause naming another skill, or a reference file has no review line. Keep `main` at zero warnings.
 
+## Separation of concerns
+
+Each kind of content lives in one place. Before adding anything, decide which layer it belongs to ([docs/skill-map.md](docs/skill-map.md) has the full map):
+
+| Put it in | If it is |
+|---|---|
+| `AGENTS.md` and `copilot/instructions-template.md` | A rule every skill should follow (labels, sources, arithmetic, answer first, tone). Change both files together. |
+| `SKILL.md` | One task's steps, the rules specific to that task, and its output shape |
+| `references/` | Knowledge: frameworks, benchmarks, primers, templates, examples, anything with a date |
+| `firm-profile.md` or the knowledge base | Anything specific to one firm |
+
+- **Don't restate shared rules in a skill.** A skill's `## Rules` section holds only rules that are true for that task and not for others. The validator warns when a `SKILL.md` repeats a shared rule.
+- **One job per skill, routing both ways.** When two skills could claim the same request, each description's "Not for … (use X)" clause names the other, and `docs/evals.md` table A2 has a near-miss prompt for each direction.
+- **Hand off outputs, not conversations.** When a skill passes work on, say what it passes and to which skill (see the handoff table in the skill map).
+- **Keep authoring and reviewing apart.** Skills that produce deliverables hand the draft to **quality-review**; they don't mark their own work as ready.
+
 ## Writing skills that load well in Copilot
 
 Copilot (Studio, Agent Builder, Copilot Chat and GitHub Copilot) loads skills in stages, and each stage has a different cost:
@@ -57,12 +73,12 @@ Also:
 ## Writing good skills
 
 - Keep each skill to one job. Several focused skills route better than one big one.
-- Put always-true behaviour (tone, guardrails) in the agent instructions (`copilot/instructions-template.md`), not in skills.
+- Put always-true behaviour (tone, guardrails, labelling and sourcing rules) in the agent instructions (`copilot/instructions-template.md`) and `AGENTS.md`, not in skills.
 - Start the workflow with **knowledge-base-first** where the user's firm is likely to have its own material.
 - Give every skill an `## Output` section: the table columns, slide-by-slide spec or document headings it returns. Copilot turns fixed shapes into Word, PowerPoint and Excel far more reliably than prose.
 - Label example numbers `[ILLUSTRATIVE]` and unverified facts `[TO VERIFY]`. Name sources and dates for benchmarks.
 - Be honest about provenance: never tell the agent to hide where material came from.
-- If you add a skill, add a routing prompt for it to `docs/evals.md` table A, and near-miss prompts to table A2 for any neighbour it could be confused with. `python3 scripts/eval_routing.py --coverage` fails if a skill has no prompt. Check whether an agent recipe in `copilot/agents/` should include it (max 8 skills per recipe).
+- If you add a skill, add a routing prompt for it to `docs/evals.md` table A, and near-miss prompts to table A2 for any neighbour it could be confused with. `python3 scripts/eval_routing.py --coverage` fails if a skill has no prompt. Check whether an agent recipe in `copilot/agents/` should include it (max 8 skills per recipe). Add it to a pack in `packs/packs.json` on the `layered-packs` branch, or the pack sync fails.
 
 ## Packs
 

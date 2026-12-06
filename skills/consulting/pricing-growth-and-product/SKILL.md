@@ -22,10 +22,10 @@ description: Pricing and commercial growth: value-based pricing, willingness to 
 **What good looks like:** `references/example-pricing-growth-and-product.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
-- Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
-- Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
-- Sanity-check arithmetic before presenting it.
-- Lead with the answer (see **executive-communication**).
+- Anchor price on customer value, not on cost-plus or competitor matching alone.
+- Quote price effects as volume and margin together; a price rise without a volume assumption is not a recommendation.
+- Don't recommend price research (conjoint and the like) unless the decision depends on it.
+- For a metric drop, confirm the drop is real before diagnosing it.
 
 ## Reference files
 
