@@ -66,6 +66,8 @@ Copy skill folders (without the collection level) into `.github/skills/` in a re
 - **Web and desktop:** Customize → Skills → upload each skill's zip (Claude layout).
 - **Claude Code:** copy skill folders into `~/.claude/skills/` or a project's `.claude/skills/`.
 
+**Add the shared rules.** Rules that apply to every skill (labels, sources, arithmetic, tone) live once, in the agent instructions, not in each skill. Paste the instruction block from [`copilot/instructions-template.md`](../copilot/instructions-template.md) into a Claude project's instructions, or into `CLAUDE.md` for Claude Code. In GitHub Copilot, put it in the target repository's `AGENTS.md` or `.github/copilot-instructions.md`.
+
 ## Platform limits these skills are built to
 
 | Limit | Value | Applies to |

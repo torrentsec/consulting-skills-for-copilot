@@ -13,6 +13,8 @@ Ready-made skill line-ups for common consulting roles. Each recipe has **8 skill
 
 The engagement manager is different from the others: it frames the engagement, briefs connected specialist agents built from the other recipes, and combines their answers. Its instructions have a block per specialist that you uncomment for the ones in play.
 
+**Add a reviewer.** For work that leaves the team, build a small separate *reviewer* agent with `quality-review` (and `knowledge-base-first`). A reviewer that didn't write the draft, and gets only the draft, the brief and the sources, catches more than the author re-reading their own work. Connect it to the engagement manager, or open it in its own conversation. In Copilot Studio, where the 8-skill limit doesn't apply, you can also add `quality-review` to any recipe.
+
 Every recipe includes **knowledge-base-first**, so the agent looks in your firm's own material before using the generic content.
 
 ## Setting up an agent from a recipe

@@ -28,10 +28,10 @@ description: Cost transformation, operations and organisation design: problem-ty
 **What good looks like:** `references/example-cost-operations-and-org-design.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
-- Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
-- Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
-- Sanity-check arithmetic before presenting it.
-- Lead with the answer (see **executive-communication**).
+- Separate structural from discretionary savings, and one-off from recurring; never present a gross figure as net.
+- Design the organisation from strategy and capabilities, not from the target headcount.
+- Never name individuals in role-impact material; work with roles and grades.
+- Flag every consultation trigger (collective consultation, works councils, unions) for HR and legal to confirm.
 
 ## Reference files
 

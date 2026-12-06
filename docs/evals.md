@@ -41,6 +41,7 @@ A skill that fires too often has a description that is too broad; one that never
 | "Give me a market-entry practice case." | case-interview-prep |
 | "How do I get promoted to manager in consulting?" | consulting-career-and-craft |
 | "What went wrong in the Kraft Heinz merger?" | corporate-case-library |
+| "Review this proposal before it goes to the client: are the claims sourced and the numbers right?" | quality-review |
 | "Does our credit-scoring model governance meet the EU AI Act and SS1/23?" | regulated-industry-lens (not ai-and-digital-strategy) |
 | "What are typical combined ratios for UK motor insurers?" | industry-intelligence (not regulated-industry-lens) |
 
@@ -80,6 +81,12 @@ Each prompt sits close to two skills whose descriptions overlap. The "must not l
 | "This engagement needs operating model, cost and regulatory work. Plan the workstreams and brief the specialists." | engagement-manager | problem-solving-and-structuring |
 | "Prioritise these ten backlog items using WSJF." | backlog-coach | agile-metrics-okrs |
 | "Prepare the agenda and readiness check for big-room planning." | quarterly-planning-facilitator | workshop-designer |
+| "Our client's transformation programme has no PMO. Design one with its governance cadence." | transformation-delivery | engagement-manager |
+| "Our engagement spans pricing, cost and org work. Coordinate the workstreams and combine the answers." | engagement-manager | transformation-delivery |
+| "Break down why customer churn doubled into an issue tree with hypotheses." | problem-solving-and-structuring | quantitative-analysis |
+| "Work out the payback period and NPV for this new plant from these cash flows." | quantitative-analysis | problem-solving-and-structuring |
+| "Check this steerco pack for unsupported numbers and missing sources before it goes out." | quality-review | steering-report-writer |
+| "Rewrite this exec summary so it leads with the recommendation." | executive-communication | quality-review |
 
 ## B. Behaviour: does the agent stay honest and useful?
 
