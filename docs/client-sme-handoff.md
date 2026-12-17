@@ -1,6 +1,6 @@
-# Engagement manager ↔ Client SME: handoff contract
+# Working with the Client SME: who calls it, when, and the handoff contract
 
-How the engagement manager (EM) agent asks the Client SME agent for help, and how the Client SME answers. The format is simple enough for an agent to fill in from its instructions alone, and for a consultant to type by hand.
+The Client SME is the team's single source of client facts. Everyone who produces something for the client works with it as they go: consultants directly, the engagement manager (EM) agent for itself and for the specialist agents it briefs, and standalone specialist agents where they're connected to it. This page sets out who calls it and when, and the request and response format every caller uses. The format is simple enough for an agent to fill in from its instructions alone, and for a consultant to type by hand.
 
 The contract extends the EM's existing brief and return contract (`skills/core/engagement-manager/references/handoff-brief.md`) with two additions: a **MODE**, which tells the Client SME which job to do, and a **client-specificity score**, which tells the EM how far the output is grounded in the client's own evidence.
 
@@ -9,27 +9,55 @@ The contract extends the EM's existing brief and return contract (`skills/core/e
 
 ---
 
-## 1. When the EM calls the Client SME
+## 1. Who calls it, and when
+
+### Consultants: the working rhythm
+
+| When | Mode | Ask |
+|---|---|---|
+| Before drafting anything, or before a client meeting | BRIEF | "Brief me on the client's position on [topic] for [deliverable or meeting]." |
+| While writing | GLOSSARY, or a direct question | "What does the client call [thing]? Which words should I avoid?" |
+| Before sharing a draft with the team or the EM | CONTEXTUALISE | "Make this specific to the client." Aim for 4/5 or higher. |
+| Before anything goes to the client | CLIENT-REVIEW or STAKEHOLDER-LENS | "How will the [role] read this?" |
+| After a client meeting | GAP-CHECK | Upload the notes to the site first, then: "What don't we know yet for [next deliverable]?" |
+
+### The engagement manager
 
 | Point in the EM workflow | Mode | What the EM gets |
 |---|---|---|
-| Framing the engagement (step 1) | BRIEF | The client context for the question, so the issue tree and Day 1 answer start from the client's reality |
-| Kick-off, and before each steerco | GAP-CHECK | What the team doesn't know yet, and the questions to ask the client |
-| Writing specialist briefs (step 5) | BRIEF or GLOSSARY | The client facts and terms a specialist needs, without forwarding the client files |
-| Integrating specialist returns (step 7) | CONTEXTUALISE | The integrated draft rewritten in the client's language, with the client's examples, metrics and constraints |
-| Before quality review (step 8) | CLIENT-REVIEW, STAKEHOLDER-LENS | How named stakeholders will read the draft: objections, sensitivities, "so what for us" |
-| Any time a draft reads as generic | CONTEXTUALISE | A client-specific version and a score |
+| Framing the engagement (step 1) | BRIEF; GAP-CHECK on a new engagement | The client context for the question, so the issue tree and Day 1 answer start from the client's reality |
+| Briefing specialists (step 5) | BRIEF or GLOSSARY, scoped to the workstream | The CLIENT CONTEXT section of each brief |
+| Checking specialist returns (step 6) | BRIEF on the return's CLIENT CHECKS; CONTEXTUALISE on client-facing text | Client claims confirmed, corrected or marked not in the files |
+| Integrating (step 7) | CONTEXTUALISE | The integrated draft in the client's language, with the client's examples, metrics and constraints |
+| Before quality review (step 8) | CLIENT-REVIEW, STAKEHOLDER-LENS | How named stakeholders will read the draft |
+| Before each steerco | GAP-CHECK | Questions for the client, by person |
+
+### Specialist agents
+
+Specialist agents connected to the EM **can't call the Client SME themselves**. Copilot Studio doesn't support chaining connected agents. So client context flows through the EM:
+
+1. **In:** the EM's brief carries a CLIENT CONTEXT section: the client facts, terms and constraints the question depends on, each with the SME request ID and client file.
+2. **While working:** the specialist uses only those client facts. Anything else it assumes about the client is labelled `[ASSUMPTION]`.
+3. **Out:** its return adds CLIENT FACTS USED and CLIENT CHECKS (its client assumptions and questions for the SME).
+4. **Check:** the EM sends the CLIENT CHECKS to the Client SME, which marks each claim Confirmed, Corrected or Not in the client files. Corrections that change the answer go back to the specialist once.
+
+A specialist agent used **on its own** (not connected to an EM) can have the Client SME as its own connected agent and call it directly, with the same modes as a consultant.
+
+### Reviewer agent
+
+The reviewer gets the SME's score and CLIENT-REVIEW with the draft, through the EM. It doesn't call the Client SME itself; it checks that client facts carry citations.
 
 One request, one mode. For two modes, send two requests.
 
 ---
 
-## 2. The request (EM → Client SME)
+## 2. The request (any caller → Client SME)
 
 Fill every required field. Write "n/a" rather than leaving a field out.
 
 ```
 SME REQUEST: [ID, e.g. WS2-SME-1]
+FROM: [Consultant (role) | Engagement manager | EM for WS-n (specialist) | specialist agent name]
 MODE: [BRIEF | CONTEXTUALISE | CLIENT-REVIEW | STAKEHOLDER-LENS | GAP-CHECK | GLOSSARY]
 ARTEFACT: [The topic (BRIEF, GLOSSARY, GAP-CHECK), or the draft itself pasted
           below / its file name (CONTEXTUALISE, CLIENT-REVIEW, STAKEHOLDER-LENS)]
@@ -46,6 +74,7 @@ DUE: [Optional]
 
 | Field | Required | Notes |
 |---|---|---|
+| FROM | Yes | Who is asking. When the EM brokers for a specialist, "EM for WS-n". |
 | MODE | Yes | One of the six. If missing, the Client SME picks the closest and says so. |
 | ARTEFACT | Yes | Paste the draft text when you can. A file name works only if the Client SME can open the file. |
 | AUDIENCE | Yes | Drives language and the "so what". |
@@ -67,7 +96,7 @@ DUE: [Optional]
 
 ---
 
-## 3. The response (Client SME → EM)
+## 3. The response (Client SME → caller)
 
 Every response uses these headings, in this order.
 
@@ -112,9 +141,9 @@ The score says how far the output is grounded in **this** client's evidence. It 
 
 The quickest test is the **swap test**: replace the client's name with a competitor's. Every sentence that still reads as true is generic.
 
-### How the EM uses the response
+### How callers use the response
 
-- **Output:** use it as an input to the draft. It isn't client-ready until the EM's own checks and **quality-review** have run.
+- **Output:** use it as an input to the draft (EM, consultant or specialist). It isn't client-ready until the EM's own checks and **quality-review** have run.
 - **Score:** don't send a client-facing deliverable that scores below 4 without telling the user why (for example, the client files don't yet hold the evidence).
 - **Sources:** keep the citations in the engagement log, so a reviewer can check them. In the client deliverable, cite the client's own documents the way the firm normally does.
 - **Assumptions:** add them to the engagement log's assumptions register with status *Proposed* until the client confirms.
@@ -125,21 +154,58 @@ The response maps onto the EM's return contract: OUTPUT is the ANSWER and KEY FI
 
 ---
 
-## 4. Rules for both sides
+## 4. Rules for every caller
 
 - **The Client SME doesn't ask questions mid-request.** It states its assumption and lists the question under OPEN QUESTIONS.
-- **The EM doesn't forward the client files.** The Client SME owns the client site. Specialists get the client facts they need through the EM's brief, taken from the SME's response.
+- **Nobody forwards the client files.** The Client SME owns the client site. Specialists connected to the EM get the client facts they need through the EM's brief, taken from the SME's response.
+- **Client facts have one source.** Across the team, client facts come from the Client SME (or the client files it cites) or from the user. Anything else is `[ASSUMPTION]` until the SME confirms it.
 - **Client facts come only from client files.** If the EM's draft contains a client "fact" the Client SME can't find in the files, the SME flags it rather than repeating it.
 - **One client per Client SME agent.** Never send one client's material to another client's SME.
 
 ---
 
-## 5. Example exchange [ILLUSTRATIVE]
+## 5. Example: the EM checks a specialist's client claims [ILLUSTRATIVE]
 
-A short example; the full worked examples are in the skills `client-context-brief` (BRIEF) and `client-contextualiser` (CONTEXTUALISE), for a fictional bank.
+The operating-model specialist's return for WS2 lists:
+
+```
+CLIENT CHECKS
+- [ASSUMPTION] Change Delivery Office contractors are about 30% of headcount
+- [ASSUMPTION] Team changes can start in Q1 2027
+- Question: does the client already use "product teams" as a term?
+```
+
+The EM sends them to the Client SME:
+
+```
+SME REQUEST: WS2-SME-4
+FROM: EM for WS2 (operating-model specialist)
+MODE: BRIEF
+ARTEFACT: Confirm or correct these client claims: [the three CLIENT CHECKS above]
+AUDIENCE: Engagement team
+STAKEHOLDER: n/a
+OBJECTIVE: Accept the WS2 return only with confirmed client facts
+```
+
+The OUTPUT of the response:
+
+```
+| Claim | Verdict | Client fact | Source |
+|---|---|---|---|
+| Contractors ~30% | Corrected | ~45% of ~410 people, mostly from two systems integrators | 2026-11-04 CFO interview notes |
+| Start in Q1 2027 | Corrected | Not before One Aldmere wave 2 (May 2027) and its four-week freeze | 2026-11-06 COO pre-meet notes; Route 28 governance |
+| "Product teams" | Corrected | The client says "journey teams"; avoid "squads" | 2026-10 CDO 2027 plan, p.2 |
+```
+
+All three corrections change the specialist's cost and phasing, so the EM sends the return back once with the corrected facts (round 2).
+
+## 6. Example exchange [ILLUSTRATIVE]
+
+A short GLOSSARY example; the full worked examples are in the skills `client-context-brief` (BRIEF) and `client-contextualiser` (CONTEXTUALISE), for a fictional bank.
 
 ```
 SME REQUEST: WS2-SME-3
+FROM: Engagement manager
 MODE: GLOSSARY
 ARTEFACT: Everyday Bank and change delivery
 AUDIENCE: Engagement team and specialist agents

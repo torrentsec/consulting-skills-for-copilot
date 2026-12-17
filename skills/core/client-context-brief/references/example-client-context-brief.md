@@ -8,6 +8,7 @@
 
 ```
 SME REQUEST: ENG-SME-1
+FROM: Engagement manager
 MODE: BRIEF
 ARTEFACT: Client context for moving Retail change delivery to persistent product teams
 AUDIENCE: Engagement team (to frame the issue tree and Day 1 answer)

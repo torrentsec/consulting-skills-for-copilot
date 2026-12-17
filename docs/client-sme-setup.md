@@ -46,9 +46,20 @@ Agent Builder creates a declarative agent from the Microsoft 365 Copilot app.
 
 Administrators can also deploy declarative agents through an app package in the Microsoft 365 admin center. That's an admin task; consultants don't need it.
 
-## Connecting the Client SME to an engagement manager agent
+## Connecting the Client SME to the team
 
-The engagement manager (EM) recipe is in [`copilot/agents/engagement-manager.md`](../copilot/agents/engagement-manager.md). The request and response formats are in [`client-sme-handoff.md`](client-sme-handoff.md).
+The whole team works with the Client SME as they produce their results. The request and response formats, and the working rhythm for each role, are in [`client-sme-handoff.md`](client-sme-handoff.md).
+
+**The platform rule that shapes this:** Copilot Studio doesn't support chaining connected agents. Its troubleshooting guide lists a `ConnectedAgentChainingNotSupported` error, and its multi-agent guidance says an agent can be connected to several main agents only if it has no connected agents of its own `[TO VERIFY: read from search summaries of Microsoft Learn]`. So:
+
+- Keep the Client SME a **leaf** agent: give it no connected agents of its own. Then it can be connected to the EM and to any standalone specialist.
+- A specialist agent that is connected to the EM **can't** also call the Client SME. The EM brokers client context for it: a CLIENT CONTEXT section in each brief, and a check of each return's CLIENT CHECKS. This is in the engagement-manager skill and the specialist return contract in `copilot/instructions-template.md`; no extra set-up is needed.
+- A specialist agent used **on its own** by consultants can have the Client SME added as a connected agent, as long as that specialist isn't connected to an EM.
+- **Consultants** use the Client SME directly in Teams or Microsoft 365 Copilot. Share the agent with the whole engagement team.
+
+### Engagement manager agent
+
+The engagement manager (EM) recipe is in [`copilot/agents/engagement-manager.md`](../copilot/agents/engagement-manager.md).
 
 **Copilot Studio (connected agents):**
 
@@ -56,7 +67,12 @@ The engagement manager (EM) recipe is in [`copilot/agents/engagement-manager.md`
 2. Open the EM agent. Make sure **generative orchestration** is on.
 3. Under **Agents**, add the Client SME as a connected agent `[TO VERIFY: menu names]`. You must own the Client SME or have it shared with you.
 4. In the EM's instructions, uncomment the **CLIENT SME** block and fill in the agent's exact name. Delete every block still commented out.
-5. Test: ask the EM to "plan the engagement" and check that it sends an SME REQUEST in BRIEF mode before building the issue tree, and that the response comes back under the SME RESPONSE headings.
+5. Paste the specialist return contract from `copilot/instructions-template.md` (which includes CLIENT FACTS USED and CLIENT CHECKS) into every specialist agent connected to the EM.
+6. Test: ask the EM to "plan the engagement" and check that it sends an SME REQUEST in BRIEF mode before building the issue tree. Then ask it to start a workstream, and check that the brief carries a CLIENT CONTEXT section and that the specialist's CLIENT CHECKS go to the Client SME before the EM accepts the return (evals C7–C8 in `docs/evals.md`).
+
+### Standalone specialist agents
+
+In Copilot Studio, open the specialist agent, check it isn't connected to an EM, and add the Client SME under **Agents** as a connected agent `[TO VERIFY: menu names]`. Add one line to its instructions: "For client facts, terms and constraints, ask the Client SME agent; don't use sector norms in their place." In Agent Builder, consultants use the Client SME side by side and paste its brief into the specialist chat.
 
 Note: when one Copilot Studio agent calls another, the conversation history may be passed along by default `[TO VERIFY in Microsoft's multi-agent guidance]`. Because the Client SME belongs to one client, connect it only to an EM working on that same client.
 

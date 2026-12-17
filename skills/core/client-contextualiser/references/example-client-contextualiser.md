@@ -8,6 +8,7 @@
 
 ```
 SME REQUEST: WS4-SME-2
+FROM: Engagement manager
 MODE: CONTEXTUALISE
 ARTEFACT: Draft executive summary, options paper (pasted below)
 AUDIENCE: Route 28 Board (CFO and COO co-chair), then ExCo

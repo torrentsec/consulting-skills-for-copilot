@@ -28,6 +28,8 @@ Rules of thumb:
 | 4. Produce | How do we say it to this audience? | executive-communication, steering-report-writer, proposals-and-commercials, workshop-designer |
 | 5. Review | Is it safe to send? | quality-review (a different agent or conversation from the author) |
 
+Running across every stage, when a Client SME agent is in play: client-context-brief, client-contextualiser, client-stakeholder-review and client-gap-check. They supply and check client facts for whoever is producing the work (see `docs/client-sme-handoff.md`).
+
 Running alongside the engagement, not in the pipeline: transformation-delivery, quarterly-planning-facilitator, retrospective-facilitator, backlog-coach, leadership-coaching. Outside client work: case-interview-prep, consulting-career-and-craft.
 
 ## 3. Handoffs: what passes between skills
@@ -47,7 +49,9 @@ A handoff passes an **output**, not the conversation. The receiving skill should
 | any produce skill | quality-review | Only the draft, the brief (audience, decision, release level) and the sources |
 | quality-review | the author | Severity-rated findings and a release verdict; the author fixes, the reviewer doesn't rewrite |
 | engagement-manager | Client SME (client-context-brief, client-contextualiser, client-stakeholder-review, client-gap-check) | An SME REQUEST: mode, artefact, audience, stakeholder, objective (`docs/client-sme-handoff.md`) |
-| Client SME | engagement-manager | An SME RESPONSE: output, client-specificity score, sources, assumptions, open questions for the client, risks |
+| Client SME | engagement-manager, or a consultant or standalone specialist agent | An SME RESPONSE: output, client-specificity score, sources, assumptions, open questions for the client, risks |
+| engagement-manager | a specialist | A CLIENT CONTEXT section in the handoff brief, taken from the Client SME's response |
+| a specialist | engagement-manager → Client SME | CLIENT FACTS USED and CLIENT CHECKS in the return; the EM has the SME confirm or correct them |
 | client-gap-check | client-context-brief | Answered questions, for the team to add to the client dossier |
 | client-stakeholder-review | client-and-stakeholder-management | Evidence-based stakeholder reactions, when the team needs a full stakeholder map or comms plan |
 

@@ -19,7 +19,7 @@ Every skill is built to Microsoft's limits (under 20,000 characters of instructi
 
 For engagements that cross specialisms, the [engagement manager](copilot/agents/engagement-manager.md) recipe builds an agent that briefs and combines specialist agents built from the other recipes.
 
-To make every deliverable specific to one client, the [Client SME](copilot/agents/client-sme.md) recipe builds an agent grounded only in that client's engagement SharePoint site. It briefs the team, rewrites generic drafts in the client's language, and reads work as the client's stakeholders would. See [docs/client-sme-setup.md](docs/client-sme-setup.md).
+To make every deliverable specific to one client, the [Client SME](copilot/agents/client-sme.md) recipe builds an agent grounded only in that client's engagement SharePoint site. It briefs the team, rewrites generic drafts in the client's language, and reads work as the client's stakeholders would. Consultants and agents work with it as they produce their results; the engagement manager brokers client context for its specialist agents. See [docs/client-sme-setup.md](docs/client-sme-setup.md).
 
 ## The skills
 

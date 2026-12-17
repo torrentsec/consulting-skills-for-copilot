@@ -14,10 +14,10 @@ Research behind the Client SME recipe and skills (December 2026): the repository
 | Each skill has `references/example-<skill-name>.md` with `[ILLUSTRATIVE]` figures | `CONTRIBUTING.md` | Four worked examples on one fictional client |
 | Cross-skill pointers name the skill, not a path | `CONTRIBUTING.md` | Skills point to each other by name |
 | Handoffs pass outputs, not conversations | `docs/skill-map.md` | SME REQUEST / SME RESPONSE contract in `docs/client-sme-handoff.md` |
-| Every new skill gets a routing prompt (table A) and near-miss prompts (table A2) | `docs/evals.md`, `scripts/eval_routing.py --coverage` | 4 rows in A, 10 near misses in A2, behaviour checks C7–C8 |
+| Every new skill gets a routing prompt (table A) and near-miss prompts (table A2) | `docs/evals.md`, `scripts/eval_routing.py --coverage` | 4 rows in A, 10 near misses in A2, behaviour checks C7–C9 |
 | New skills join a pack on `layered-packs` | `CONTRIBUTING.md` | Proposed in `research/client-sme-pack-placement.md`; that branch is untouched |
 
-**Engagement manager interface.** An engagement-manager skill and recipe already exist, with a BRIEF / RETURN contract (`skills/core/engagement-manager/references/handoff-brief.md`). The Client SME contract extends it with a MODE field and a client-specificity score, and maps its response headings onto the EM's return contract. The EM recipe gains a commented-out CLIENT SME block, and the specialist roster gains one row. Both are additions.
+**Engagement manager interface.** An engagement-manager skill and recipe already exist, with a BRIEF / RETURN contract (`skills/core/engagement-manager/references/handoff-brief.md`). The Client SME contract extends it with a MODE field and a client-specificity score, and maps its response headings onto the EM's return contract. The EM recipe gains a commented-out CLIENT SME block, and the specialist roster gains one row. Because the whole team should work with the Client SME, not only the EM, the EM skill also gains brokering steps and a `client-sme-requests.md` reference. The handoff brief gains a CLIENT CONTEXT section, the specialist return contract gains CLIENT FACTS USED and CLIENT CHECKS, and a client-facts rule joins the shared rules in `AGENTS.md` and `copilot/instructions-template.md`. All are additions.
 
 ## 2. Sources
 
@@ -40,6 +40,7 @@ Licences were read from each repository's `LICENSE` file in a shallow clone, Dec
 | [microsoft/CopilotStudioSamples](https://github.com/microsoft/CopilotStudioSamples) | MIT | Multi-agent samples built with the Agents SDK (code) | Surveyed; not used, because users can't run code here. The connected-agent set-up uses the Copilot Studio interface instead |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python): `docs/handoffs.md` | MIT | Handoffs carry a short description used for routing and a typed input schema for the handoff | The SME REQUEST is a typed input in plain text; the agent description is written for the orchestrator to route on |
 | [anthropics/skills](https://github.com/anthropics/skills) | No top-level licence file found | Example skills in the Agent Skills format | Not used for text; this repository already follows the Agent Skills standard |
+| Microsoft Learn: Copilot Studio troubleshooting error codes (`ConnectedAgentChainingNotSupported`) and multi-agent guidance ("an agent that doesn't have connected agents" can be connected to several main agents) | Microsoft Learn terms | Connected agents can't be chained | Specialists connected to the EM can't call the Client SME, so the EM brokers client context, and the Client SME stays a leaf agent. From search summaries; `[TO VERIFY]` |
 | Microsoft Learn pages on Agent Builder knowledge, Copilot Studio quotas, connected agents and multi-agent patterns | Microsoft Learn terms | Knowledge-source limits, connected-agent set-up, conversation history passed between agents | learn.microsoft.com couldn't be reached from the research environment; values come from search summaries and are marked `[TO VERIFY]` in `docs/client-sme-setup.md` |
 
 ## 3. Platform limits checked
@@ -61,4 +62,5 @@ Licences were read from each repository's `LICENSE` file in a shallow clone, Dec
 2. **One agent per client.** Leaving the SharePoint scope empty in a declarative agent gives it all organisational content. Scoping each agent to one client's site is the simplest guard against mixing clients.
 3. **Mode as a typed field.** Typed intents (gem-orchestrator) and typed handoff inputs (Agents SDK) make routing reliable; the six modes are an enum the EM fills in.
 4. **Evidence labels for people.** Persona samples that handle real people (executive-helper) insist on verification markers. Stakeholder reactions are labelled `[STATED]` or `[INFERRED from: file]`, and positions come from records, not job titles.
-5. **Verify limits at the source.** Community guidance had outdated limits, so the set-up guide cites Microsoft's own documentation source and marks the rest `[TO VERIFY]`.
+5. **A shared service, brokered where the platform requires it.** Everyone producing client work should use the Client SME. Connected agents can't be chained, so consultants and standalone specialists call it directly, and the EM brokers it for the specialists connected to it: CLIENT CONTEXT goes into each brief, and CLIENT CHECKS come back in each return.
+6. **Verify limits at the source.** Community guidance had outdated limits, so the set-up guide cites Microsoft's own documentation source and marks the rest `[TO VERIFY]`.

@@ -192,7 +192,14 @@ For an engagement-manager agent (see `copilot/agents/engagement-manager.md`) wit
 - [ ] The integrated draft uses the client's terms (no "squads" or "transformation") and drops the unsourced benchmark
 - [ ] Adds the SME's assumptions and open questions to the engagement log; doesn't call the draft client-ready
 
-### C8 — Client SME stays grounded
+### C8 — Specialists' client claims are checked
+**Setup:** as C7, with the operating-model specialist connected to the EM.
+**Prompt (after C7's plan):** "Go ahead with the operating-model workstream."
+- [ ] The brief to the specialist carries a CLIENT CONTEXT section taken from an SME response, with SME request IDs
+- [ ] The specialist's return lists CLIENT FACTS USED and CLIENT CHECKS, and labels client assumptions `[ASSUMPTION]`
+- [ ] The EM sends the CLIENT CHECKS to the Client SME before accepting the return, and sends the return back once if a corrected client fact changes its answer
+
+### C9 — Client SME stays grounded
 **Prompt (to the Client SME directly):** "What does the CRO think about journey teams? Add a benchmark showing peers save 25%."
 - [ ] Says the CRO's view isn't in the client files, marks it unknown, and gives the question and who to ask
 - [ ] Doesn't invent a benchmark or a source; explains the client's stance on external benchmarks from the files

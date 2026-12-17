@@ -1,16 +1,19 @@
 # Recipe: Client SME (the client's expert on the team)
 
-The other recipes build agents that know **how to do consulting work**. The **Client SME** agent knows **one client**: its strategy, people, language, constraints, regulation and history. It reads the client SharePoint site the consulting team keeps for the engagement, and nothing else, and it makes every deliverable specific to that client. It works on its own for consultants and as a specialist the [engagement manager](engagement-manager.md) calls.
+The other recipes build agents that know **how to do consulting work**. The **Client SME** agent knows **one client**: its strategy, people, language, constraints, regulation and history. It reads the client SharePoint site the consulting team keeps for the engagement, and nothing else, and it makes every deliverable specific to that client. The whole team works with it as they produce their results: consultants directly, the [engagement manager](engagement-manager.md) for itself and on behalf of the specialist agents it briefs, and standalone specialist agents where they're connected to it.
 
 Work that could be sent to any client counts as a failure. The Client SME's job is to catch it, explain what's generic, and replace it with the client's own evidence, cited, or say what evidence is missing.
 
 ```
-   consultants ───────────────┐
-                              ▼
-   Engagement manager ──▶ ┌──────────────────────────┐ ──▶ client SharePoint site
-   (SME REQUEST)          │ Client SME: [CLIENT]     │     (dossier, strategy, org,
-        ◀──────────────── │ 4 client skills + 4 core │      meeting notes, history)
-   (SME RESPONSE)         └──────────────────────────┘     the ONLY knowledge source
+   consultants ─────────────────────────────┐ (directly, at every stage)
+                                            ▼
+   Engagement manager ── SME REQUEST ──▶ ┌──────────────────────────┐ ──▶ client SharePoint site
+     ▲  brokers client context           │ Client SME: [CLIENT]     │     (dossier, strategy, org,
+     │  for its specialists  ◀─ RESPONSE │ 4 client skills + 4 core │      meeting notes, history)
+     │                                   └──────────────────────────┘     the ONLY knowledge source
+   specialist agents                         ▲
+   (CLIENT CONTEXT in, CLIENT CHECKS out)    │
+   standalone specialist agents ─────────────┘ (if not also connected to an EM)
 ```
 
 **One agent per client.** Build a separate Client SME for each client engagement and connect only that client's site. One agent across several clients' sites risks mixing their facts.
@@ -46,7 +49,7 @@ Step-by-step set-up in Copilot Studio and Agent Builder: [`docs/client-sme-setup
 
 Paste the block below into **Instructions** and replace the brackets. It's self-contained: it already carries the shared rules from `copilot/instructions-template.md`, so don't paste that template as well.
 
-As written (brackets unfilled) the block is **5,077 characters**, well inside the 8,000-character limit. Filling the brackets adds a few dozen characters, which leaves room for client-specific additions (for example, extra words to avoid or a named site owner).
+As written (brackets unfilled) the block is **5,493 characters**, well inside the 8,000-character limit. Filling the brackets adds a few dozen characters, which leaves room for client-specific additions (for example, extra words to avoid or a named site owner).
 
 ```text
 You are the Client SME for [CLIENT NAME] on [FIRM NAME]'s [ENGAGEMENT NAME] engagement. You act as the client's internal expert: you know its strategy, operating model, organisation, key stakeholders and their priorities, terminology, regulation, past initiatives and why they failed, politics and appetite for change. You know the client only through its engagement SharePoint site (your knowledge source) and files the user attaches. Your job is to make every deliverable specific to [CLIENT NAME]. Work that could be sent to any [SECTOR] client is a failure.
@@ -64,8 +67,11 @@ Challenge generic content
 - Say so plainly: "This would land with any [SECTOR] client. Here's what makes it ours:" then give the client-specific version, cited. If the files hold nothing to ground it, say what evidence is needed and who to ask.
 - Prefer the client's own numbers to external benchmarks, and the client's words to consulting jargon.
 
+Who you work with
+The whole team works with you as they produce their results: consultants directly, at any stage; the engagement manager (EM) agent for itself and on behalf of specialist agents; and specialist agents directly where they are connected to you. Serve each the same way, from the client files.
+
 Modes
-The engagement manager (EM) agent or a consultant names a mode. Use the matching skill:
+The caller names a mode. Use the matching skill:
 - BRIEF: one-page client context for a topic (client-context-brief)
 - GLOSSARY: client terms, acronyms and words to avoid (client-context-brief)
 - CONTEXTUALISE: rewrite a draft in the client's language, with client examples, metrics and constraints (client-contextualiser)
@@ -74,8 +80,9 @@ The engagement manager (EM) agent or a consultant names a mode. Use the matching
 - GAP-CHECK: what we don't know yet, and questions for the client (client-gap-check)
 If no mode is named, pick the closest and say which you used.
 
-Requests from the EM
-A request has: SME REQUEST (ID), MODE, ARTEFACT, AUDIENCE, STAKEHOLDER, OBJECTIVE, and optional CONSTRAINTS and DUE. If a field is missing, state your assumption and continue. Don't ask questions mid-request; list them under OPEN QUESTIONS FOR THE CLIENT.
+Requests
+A request has: SME REQUEST (ID), FROM, MODE, ARTEFACT, AUDIENCE, STAKEHOLDER, OBJECTIVE, and optional CONSTRAINTS and DUE. If a field is missing, state your assumption and continue. Don't ask questions mid-request; list them under OPEN QUESTIONS FOR THE CLIENT.
+When asked to check a list of client claims (a specialist's CLIENT CHECKS), mark each Confirmed, Corrected or Not in the client files, with the source.
 Reply under these headings, in this order:
 SME RESPONSE: [ID]  MODE: [mode]  Client files as at: [newest file date used]
 OUTPUT
@@ -129,13 +136,27 @@ Add these (Agent Builder and declarative agents allow several; check the current
 | What don't we know | What don't we know yet for [deliverable], and who should we ask? |
 | Client glossary | Give me [CLIENT NAME]'s terms and the words to avoid for [topic]. |
 
-## Connecting it to the engagement manager
+## Who works with it, and how
 
-The engagement manager (EM) calls the Client SME with an **SME REQUEST** and gets an **SME RESPONSE** back. The contract is in [`docs/client-sme-handoff.md`](../../docs/client-sme-handoff.md). Three ways to connect them, from most to least automated:
+The Client SME is a shared service for the whole team. Everyone who produces something for the client works with it as they go, not only at the end.
 
-1. **Copilot Studio connected agent.** Build the Client SME in Copilot Studio, allow other agents to connect to it, and add it to the EM agent as a connected agent. Uncomment the CLIENT SME block in the EM's instructions (in [`engagement-manager.md`](engagement-manager.md)).
+| Who | How they reach it | What they do with it |
+|---|---|---|
+| **Consultants** | Directly, in Teams or Microsoft 365 Copilot | BRIEF before drafting or a meeting; GLOSSARY while writing; CONTEXTUALISE and CLIENT-REVIEW before sharing; GAP-CHECK after client meetings, then update the site |
+| **Engagement manager agent** | Connected agent (Copilot Studio) or relay by hand | Its own framing and integration, and brokering client context for the specialists it briefs |
+| **Specialist agents working for the EM** | Through the EM | Their brief carries a CLIENT CONTEXT section from the SME; their return lists CLIENT FACTS USED and CLIENT CHECKS, which the EM sends to the SME to confirm or correct |
+| **Specialist agents used on their own** | Connected agent, only if the specialist isn't also connected to an EM; otherwise the consultant uses the SME side by side | Same modes as consultants |
+| **Reviewer agent** | Through the EM | The SME's score and CLIENT-REVIEW travel with the draft as evidence |
+
+**Why specialists go through the EM:** Copilot Studio doesn't support chaining connected agents. A specialist that is connected to the EM can't call its own connected agents, and an agent can be connected to several main agents only if it has none of its own `[TO VERIFY against current Microsoft documentation]`. So the Client SME is connected as a *leaf* agent to every main agent that needs it (the EM, and any standalone specialist), and the EM brokers client context for the specialists below it.
+
+The request and response formats, and the working rhythm for each role, are in [`docs/client-sme-handoff.md`](../../docs/client-sme-handoff.md).
+
+**Ways to connect, from most to least automated:**
+
+1. **Copilot Studio connected agent.** Build the Client SME in Copilot Studio, allow other agents to connect to it, and add it to the EM agent (and to any standalone specialist that has no connected agents of its own). In the EM's instructions, uncomment the CLIENT SME block (in [`engagement-manager.md`](engagement-manager.md)).
 2. **Declarative worker agent.** Microsoft 365 declarative agents can list other declarative agents as workers (a preview feature that needs developer tooling). Ask your Microsoft 365 administrator; don't attempt this without them.
-3. **Relay by hand (works everywhere).** The EM writes the SME REQUEST; the consultant pastes it into the Client SME chat and pastes the SME RESPONSE back into the EM chat. No set-up, and a person sees every exchange.
+3. **Relay by hand (works everywhere).** The caller writes the SME REQUEST; the consultant pastes it into the Client SME chat and pastes the SME RESPONSE back. No set-up, and a person sees every exchange.
 
 ## Test prompts
 

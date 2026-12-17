@@ -14,7 +14,11 @@ Ready-made skill line-ups for common consulting roles. Each recipe has **8 skill
 
 The engagement manager is different from the others: it frames the engagement, briefs connected specialist agents built from the other recipes, and combines their answers. Its instructions have a block per specialist that you uncomment for the ones in play.
 
-The Client SME is different again: build **one per client engagement**, with that client's SharePoint site as its only knowledge. It works with consultants directly and as a specialist the engagement manager calls (contract: [`docs/client-sme-handoff.md`](../../docs/client-sme-handoff.md)).
+The Client SME is different again: build **one per client engagement**, with that client's SharePoint site as its only knowledge. The whole team works with it as they produce their results (contract and working rhythm: [`docs/client-sme-handoff.md`](../../docs/client-sme-handoff.md)):
+
+- **Consultants** use it directly: a brief before drafting, then contextualise and review before sharing.
+- **Specialist agents connected to an engagement manager** get client context through the EM, because connected agents can't be chained. Their briefs carry a CLIENT CONTEXT section, and their returns list CLIENT FACTS USED and CLIENT CHECKS. The specialist return contract in `copilot/instructions-template.md` includes both.
+- **Specialist agents used on their own** can add the Client SME as a connected agent, but only if they aren't also connected to an EM.
 
 **Add a reviewer.** For work that leaves the team, build a small separate *reviewer* agent with `quality-review` (and `knowledge-base-first`). A reviewer that didn't write the draft, and gets only the draft, the brief and the sources, catches more than the author re-reading their own work. Connect it to the engagement manager, or open it in its own conversation. In Copilot Studio, where the 8-skill limit doesn't apply, you can also add `quality-review` to any recipe.
 
