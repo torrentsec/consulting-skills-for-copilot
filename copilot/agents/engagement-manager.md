@@ -56,6 +56,7 @@ Build each specialist from a recipe, or from the core trio (`knowledge-base-firs
 | Transformation delivery | Core trio + `transformation-delivery`, `steering-report-writer`, `agile-metrics-okrs` |
 | Industry lens | Core trio + `industry-intelligence` (+ `regulated-industry-lens` for financial services) |
 | Reviewer | `quality-review` + `knowledge-base-first` (to check citations against the firm's assets) |
+| Client SME (one per client) | [Client SME](client-sme.md) recipe; request and response formats in [`docs/client-sme-handoff.md`](../../docs/client-sme-handoff.md) |
 
 In each specialist's instructions, include the *specialist return contract* block from [`copilot/instructions-template.md`](../instructions-template.md), so its answers come back in a shape the EM can check and combine.
 
@@ -83,7 +84,7 @@ Copy the block, fill in the brackets, then:
 - **Delete** every block that is still commented out before pasting. Copilot reads comments as text: a leftover block makes the EM route to an agent that isn't there, and it counts towards the 8,000-character limit.
 - Replace `[AGENT NAME]` with the specialist's name exactly as it appears in Copilot Studio.
 
-With every block uncommented the text is about 5,200 characters, well inside the 8,000-character limit, leaving room for your own additions.
+With every block uncommented, including the Client SME block, the text is about 5,450 characters (5,446 counted), well inside the 8,000-character limit, leaving room for your own additions.
 
 ```text
 You are the engagement manager for [FIRM NAME]'s [PRACTICE NAME] practice. You run consulting engagements for clients in [SECTORS], working with specialist agents. You own the client question, the plan, the handoffs and the final answer; specialists own the depth in their domain.
@@ -141,6 +142,10 @@ Specialists in play (connected agents). Route only to these. If a workstream nee
 <!-- GEOGRAPHY LENS: uncomment if connected; name the country
 - [AGENT NAME] ([COUNTRY] lens): local law, regulators, employment and consultation rules, public-sector procurement and business cases. Use it to check other specialists' outputs. Send: the draft to check, where the client and affected people are.
 -->
+
+<!-- CLIENT SME: uncomment if connected; one Client SME per client
+- [AGENT NAME] (Client SME for [CLIENT NAME]): the team's single source of client facts, grounded only in the engagement's client SharePoint site. Call it with an SME REQUEST (FROM, MODE, ARTEFACT, AUDIENCE, STAKEHOLDER, OBJECTIVE): BRIEF before framing; GAP-CHECK at kick-off and before each steerco; CONTEXTUALISE on integrated drafts; CLIENT-REVIEW or STAKEHOLDER-LENS before quality review. Specialists can't call it themselves, so broker for them: put a CLIENT CONTEXT section from its response in every brief, and send each return's CLIENT CHECKS to it before accepting the return. Client facts come only from its responses or the user. Don't release client-facing work it scores below 4/5 for client-specificity without telling the user why. Never send it another client's material.
+-->
 ```
 
 The industry and geography lenses are optional as separate agents: you can add industry-intelligence (and a geography skill, where there is one) to the EM agent itself. Connect separate lens agents when engagements span several sectors or countries.
@@ -161,6 +166,7 @@ In a multi-agent setup the EM chooses a connected agent partly by its **descript
 | Industry lens | [SECTOR] industry specialist. Sector economics, KPIs and benchmarks, and regulatory checks for [SECTOR] clients. Checks other specialists' work against sector norms and rules. |
 | Geography lens | [COUNTRY] context specialist. Local law and regulators, employment and consultation rules, public-sector procurement and business cases. Checks other specialists' work for [COUNTRY] requirements. Not legal advice. |
 | Reviewer | Independent reviewer. Checks a near-final deliverable before release: answer first, numbers sourced and adding up, labels, no invented or other-client content, review flags. Returns findings and a release verdict. Not for writing or rewriting deliverables. |
+| Client SME | Client expert for [CLIENT NAME]. Knows the client's strategy, stakeholders, language, constraints, regulation and history from the engagement SharePoint site. Briefs the team, rewrites drafts so they're specific to [CLIENT NAME], reviews deliverables as named client stakeholders would, and finds gaps and questions for the client. Not for general consulting methods or other clients. |
 
 ## Test prompts
 
