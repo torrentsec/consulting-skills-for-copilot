@@ -224,10 +224,9 @@ pip install anthropic
 ant auth login   # or set ANTHROPIC_API_KEY
 python3 scripts/eval_routing.py                          # all prompts against skills/
 python3 scripts/eval_routing.py --coverage               # offline: every skill has a routing prompt; no model calls
-python3 scripts/eval_routing.py --packs packs            # on the layered-packs branch: route to packs instead
 ```
 
-- A prompt passes if the model picks the expected skill (or, with `--packs`, a pack that contains it) and not the "must not load" neighbour.
+- A prompt passes if the model picks the expected skill and not the "must not load" neighbour.
 - The model sees only names and descriptions, as Copilot's orchestrator does, but it is a different model. Treat a failure as a signal to look at the descriptions, and confirm important changes in the real host.
 - Each run makes one model call per prompt (about 60 calls). The report lists failures first, with the skill that was picked.
 - CI runs `--coverage` on every pull request that touches skills or this file. The full model-based run happens in CI only when an `ANTHROPIC_API_KEY` secret is set on the repository.

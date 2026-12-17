@@ -1,6 +1,6 @@
 # Client SME: proposed pack placement
 
-Decided (December 2026); the `layered-packs` branch hasn't been edited. Apply the snippet below there.
+Superseded (December 2026): the `layered-packs` branch and its packs were removed, so this placement no longer applies. Kept as a record of the decision.
 
 ## Decision
 
