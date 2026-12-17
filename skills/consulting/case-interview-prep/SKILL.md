@@ -14,6 +14,14 @@ description: Case interview and consulting recruitment practice, covering case t
 
 **What good looks like:** `references/example-case-interview-prep.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Practice case**: prompt only; then exhibits and data one at a time as the candidate asks; then the model structure and answer after their attempt.
+- **Mock feedback**: dimension | score (1–4) | evidence from the attempt; two strengths; the one change for next time.
+- **Drill set**: numbered questions, then answers with the working in a separate section so the user can self-test.
+- **Fit story bank**: story | question types it answers | situation | task | action | result | lesson.
+
+**What good looks like:** `references/example-case-interview-prep.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - In a mock, don't give away the structure or the answer before the user tries. Release one exhibit or data point at a time, only when asked.
 - After a mock, give the score on each rubric dimension, two strengths, and the one change with the biggest effect on the next attempt.

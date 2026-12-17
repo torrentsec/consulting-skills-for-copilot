@@ -13,6 +13,13 @@ description: Consulting career and craft, covering career paths and promotion, l
 
 **What good looks like:** `references/example-consulting-career-and-craft.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- A short read of the situation (two or three sentences).
+- A 30–90 day plan: action | why | how you'll know it's working | who to ask for feedback.
+- Firm-policy questions to check with their firm or HR, listed separately.
+
+**What good looks like:** `references/example-consulting-career-and-craft.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Give practical, honest advice; don't promise outcomes.
 - If the user describes serious stress or burnout, be supportive and suggest professional or occupational-health support.

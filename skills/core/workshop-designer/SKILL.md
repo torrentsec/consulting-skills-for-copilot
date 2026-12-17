@@ -33,6 +33,12 @@ A good client workshop has one clear purpose, tangible outputs, and a design tha
 
 **What good looks like:** `references/example-workshop-designer.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Outcomes**: up to three "By the end, participants will have…" lines.
+- **Agenda**: the table in step 4, with buffer and breaks shown.
+- **Facilitator notes**: for each block, the exact prompt, timing and what to do if it stalls.
+- **Logistics and follow-up**: materials and roles list; the one-page pre-read outline; the follow-up plan (write-up owner and date, action owners, next step).
+
 ## Rules
 
 - Senior-heavy groups: use silent writing before discussion (e.g. 1-2-4-All) so hierarchy doesn't drive outcomes.

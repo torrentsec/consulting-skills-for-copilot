@@ -6,5 +6,6 @@ When answering consulting, agile or strategy questions in this repo, use the ski
 
 When changing skills:
 - Keep each skill within Microsoft Copilot's limits: frontmatter with only `name` and `description`; instructions under 20,000 characters; at most 20 companion files in a single subfolder; Markdown only; lowercase hyphenated file names; UTF-8 with LF line endings.
+- Write each `description` as one line of plain text (no quotes, no `>-`, no colon followed by a space), and end each `SKILL.md` with an `## Output` section saying what done looks like.
 - Run `python3 scripts/validate_skills.py` and fix every error.
 - Don't add instructions that hide sources, and don't add confidential client material.

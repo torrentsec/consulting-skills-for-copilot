@@ -38,7 +38,7 @@ These are the strictest common limits across Microsoft Copilot, GitHub Copilot a
 - Every reference file has a review line under its title: `> Last reviewed: YYYY-MM` once someone has checked its dated facts against current sources, or `> Last reviewed: not yet`. Update the date whenever you check the facts. The agent treats `not yet` and dates over 12 months old as `[TO VERIFY]`; the validator warns when a date is over 18 months old.
 - Each skill has a worked example, `references/example-<skill-name>.md`: one typical request and a good answer in the skill's output shape, with every figure labelled `[ILLUSTRATIVE]`. The skill name in the file name keeps it unique. Exception: `industry-intelligence` keeps its example inline.
 
-The validator **warns** (and CI shows the warning) when a description has no "Not for … (use X)" clause naming another skill, or a reference file has no review line. Keep `main` at zero warnings.
+The validator **warns** (and CI shows the warning) when a description has no "Not for … (use X)" clause naming another skill, a `SKILL.md` has no `## Output` section, or a reference file has no review line. Keep `main` at zero warnings.
 
 ## Separation of concerns
 
@@ -68,7 +68,11 @@ Also:
 - **Make each skill work on its own.** A skill can suggest using another skill, but Copilot can't be made to load it. Say what to do inline (for example "search the connected knowledge sources first") and name the other skill as the fuller method.
 - **Assume permission-trimmed knowledge.** Copilot's knowledge search returns only what the user can open, so "nothing found" may mean "no access".
 - **Specify output shapes that map to Office files.** Copilot can often create Word, PowerPoint and Excel files. A slide-by-slide spec (action title, body, source, notes) or a table with fixed columns converts cleanly.
-- **Check routing after every description change** with the prompts in `docs/evals.md`: run `python3 scripts/eval_routing.py` (see section E there), then confirm in the activity view of the real host which skill or pack fired.
+- **End every skill with `## Output`.** Say what the skill returns, in what shape, so the agent knows what done looks like and stops there. Current models (for example GPT-6.2 Astra) finish or hand back sooner than older ones, so an explicit finish line matters more than it did.
+- **Write plain instructions, once.** No capitals, "IMPORTANT" or "ALWAYS/NEVER" for emphasis, and no repeating a rule to make it stick: current models follow plain instructions and over-apply shouted ones. Don't script what the model does unprompted ("think step by step", "double-check your work", "be concise"); keep the steps that carry the method.
+- **Say which decisions need the user.** Elsewhere, tell the agent to make a reasonable, reversible assumption, state it and carry on, rather than stopping to ask.
+- **Prune when the model changes.** When the host's model is upgraded, rerun `docs/evals.md` and remove instructions the new model no longer needs; old workarounds cost context on every turn.
+- **Check routing after every description change** with the prompts in `docs/evals.md`: run `python3 scripts/eval_routing.py` (see section E there), then confirm in the activity view of the real host which skill fired.
 
 ## Writing good skills
 

@@ -24,6 +24,12 @@ Big-room planning aligns many teams on shared objectives for the next quarter an
 
 **What good looks like:** `references/example-quarterly-planning-facilitator.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Readiness check**: the RAG table in step 1, worst gaps first, with a one-line go / no-go call.
+- **Agenda**: time | block | purpose | who | output, for the chosen format (2 days in person or 3–4 remote days).
+- **Planning outputs pack**: objectives (committed and stretch, with business value), the dependency list in step 4, the ROAM log in step 5 and the confidence-vote result with any re-plan actions.
+- **Predictability**: planned vs achieved business value per team, once the quarter ends.
+
 ## Rules
 - Teams plan their own work; leaders set priorities and remove impediments — don't let managers fill in team plans.
 - Plan to ~80% of capacity; leave room for unplanned work and innovation.

@@ -37,7 +37,7 @@ Score each 1–5 using `references/maturity-rubric.md`.
 4. Note **bright spots** — what works and could be scaled.
 5. Separate what people *say* from what *artefacts show*; call out contradictions.
 
-## Outputs
+## Output
 
 - **Heatmap table**:
 

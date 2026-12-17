@@ -33,6 +33,15 @@ Size of backlog vs throughput (months of work), age of items, % of items with cl
 
 **What good looks like:** `references/example-backlog-coach.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Story review**: the table in A, one row per item, ready to paste into Excel or a backlog tool.
+- **Rewritten stories**: "As a … I want … so that …", then acceptance criteria as Given / When / Then, then non-functional and control criteria as a checklist.
+- **Splits**: 2–3 options (option | slices | pattern used | trade-off), with the recommended one marked.
+- **Prioritisation**: item | scores per factor | job size | WSJF (or cost of delay / MoSCoW) | rank, plus two lines on where judgement should override the score.
+- **Health check**: measure | value | healthy range | action.
+
+**What good looks like:** `references/example-backlog-coach.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Keep the product owner's intent; flag when you've changed meaning.
 - Don't add story points or estimates unless asked; never convert points to hours.

@@ -33,6 +33,13 @@ The point of a retrospective is one or two improvements the team actually makes,
 
 **What good looks like:** `references/example-retrospective-facilitator.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Run sheet**: the five-stage table above with times filled in for the session length, plus materials and the board or tool layout.
+- **Write-up** (one page, shareable with the team): what went well; themes (theme | evidence in the team's words | root-cause hypothesis); actions (action | owner | due | how we'll know it worked), at most three; previous actions (action | status | note).
+- **Health check**: dimension | score this time | last time | trend | comment.
+
+**What good looks like:** `references/example-retrospective-facilitator.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 
 - Blameless: refer to systems and processes, never named individuals, in write-ups.
