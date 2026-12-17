@@ -1,6 +1,6 @@
 ---
 name: corporate-case-library
-description: A library of written-up real-world corporate cases: landmark mergers and acquisitions (including hostile takeovers and blocked deals) and corporate governance failures and frauds, each with lessons for consultants. Use when the user wants a real example or precedent for an M&A, integration, governance or fraud point, or wants to study what went wrong or right in a famous deal. Not for confidential client case studies (use knowledge-base-first).
+description: A library of written-up real-world corporate cases, covering landmark mergers and acquisitions (including hostile takeovers and blocked deals) and corporate governance failures and frauds, each with lessons for consultants. Use when the user wants a real example or precedent for an M&A, integration, governance or fraud point, or wants to study what went wrong or right in a famous deal. Not for confidential client case studies (use knowledge-base-first).
 ---
 
 # Corporate case library

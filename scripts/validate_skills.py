@@ -7,7 +7,8 @@ The rules are the strictest common denominator of the platforms' published limit
   - SKILL.md has YAML frontmatter with exactly `name` and `description`
   - name: 1-64 chars, lowercase letters/digits/hyphens, no leading, trailing or double
     hyphens, matches the folder name, unique across the repo
-  - description: 1-1024 chars (warning above 500)
+  - description: 1-1024 chars (warning above 500), on one line as plain YAML: no quotes,
+    no block scalar (>- or |), no ': ' or ' #' inside, no leading YAML symbol
   - SKILL.md body under 20,000 characters (Microsoft) and 500 lines (Claude guidance)
   - companion files at most one folder below the skill (skill/<folder>/<file>), which keeps
     every skill within Agent Builder's maximum directory depth of 3
@@ -110,6 +111,10 @@ def check_skill(skill, errors, warnings):
         errors.append(f"{tag}: name '{name}' must be 1-64 chars of lowercase letters, digits and single hyphens")
     if name != skill.name:
         errors.append(f"{tag}: name '{name}' must match the folder name")
+    raw = re.search(r"^description:[ \t]*(.*)$", md.read_text(encoding="utf-8").split("\n---", 1)[0], re.M)
+    raw = raw.group(1) if raw else ""
+    if raw[:1] in ">|" or raw[:1] in "'\"" or ": " in raw or " #" in raw or raw.endswith(":") or (raw[:1] and raw[0] in "-?:,[]{}#&*!%@`"):
+        errors.append(f"{tag}: description must be one line of plain text that YAML reads as-is: no quotes, no '>-' or '|', no ': ' or ' #' inside, and no leading YAML symbol (reword rather than quote; some hosts' parsers reject the rest)")
     if not 1 <= len(desc) <= 1024:
         errors.append(f"{tag}: description is {len(desc)} chars (must be 1-1024)")
     elif len(desc) > 500:

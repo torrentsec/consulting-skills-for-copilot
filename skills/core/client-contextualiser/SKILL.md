@@ -1,6 +1,6 @@
 ---
 name: client-contextualiser
-description: Rewrites a draft deck, memo, workshop plan or recommendation so it is specific to one client, using their language, examples, metrics, constraints and history from the client files, with each change cited and a client-specificity score. Use for "make this specific to the client", "this is too generic", "put this in their language", or MODE: CONTEXTUALISE. Not for tightening structure or exec summaries (use executive-communication) or a pre-release check (use quality-review).
+description: Rewrites a draft deck, memo, workshop plan or recommendation so it is specific to one client, using their language, examples, metrics, constraints and history from the client files, with each change cited and a client-specificity score. Use for "make this specific to the client", "this is too generic", "put this in their language", or a request in CONTEXTUALISE mode. Not for tightening structure or exec summaries (use executive-communication) or a pre-release check (use quality-review).
 ---
 
 # Client contextualiser

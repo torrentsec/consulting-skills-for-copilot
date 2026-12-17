@@ -1,6 +1,6 @@
 ---
 name: quantitative-analysis
-description: Quantitative and qualitative analysis for consulting work: market sizing, unit economics, financial diagnostics, statistics, NPV, interview coding and themes, SQL, process mining and quantitative risk. Use when the user needs numbers worked out, a market sized, a model or analysis designed, survey or interview data analysed, or an estimate sanity-checked. Not for chart design (use executive-communication) or framing the problem (use problem-solving-and-structuring).
+description: Quantitative and qualitative analysis for consulting work, covering market sizing, unit economics, financial diagnostics, statistics, NPV, interview coding and themes, SQL, process mining and quantitative risk. Use when the user needs numbers worked out, a market sized, a model or analysis designed, survey or interview data analysed, or an estimate sanity-checked. Not for chart design (use executive-communication) or framing the problem (use problem-solving-and-structuring).
 ---
 
 # Quantitative analysis

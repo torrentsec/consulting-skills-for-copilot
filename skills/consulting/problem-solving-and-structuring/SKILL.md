@@ -1,6 +1,6 @@
 ---
 name: problem-solving-and-structuring
-description: Hypothesis-driven problem solving for business problems: problem statements, MECE issue trees, frameworks, Day 1 answers, synthesis and recommendations, decisions under uncertainty, and insight into action. Use when the user brings an unstructured business problem, asks for a framework or issue tree, needs to structure analysis, or wants a recommendation. Not for case-interview practice (use case-interview-prep) or working out the numbers (use quantitative-analysis).
+description: Hypothesis-driven problem solving for business problems, covering problem statements, MECE issue trees, frameworks, Day 1 answers, synthesis and recommendations, decisions under uncertainty, and insight into action. Use when the user brings an unstructured business problem, asks for a framework or issue tree, needs to structure analysis, or wants a recommendation. Not for case-interview practice (use case-interview-prep) or working out the numbers (use quantitative-analysis).
 ---
 
 # Problem solving and structuring

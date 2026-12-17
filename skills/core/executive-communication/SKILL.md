@@ -1,6 +1,6 @@
 ---
 name: executive-communication
-description: Structures and writes executive communication: pyramid principle and SCQA, exec summaries, deck storylines with action titles, board papers, emails to senior clients, chart choice, and handling tough questions in the room. Use to make something more executive, tighten a storyline, write an exec summary or board paper, or rehearse hostile Q&A. Not for status or steerco reports (use steering-report-writer), workshops (use workshop-designer) or a pre-release error check (use quality-review).
+description: Writes executive communication, covering pyramid principle and SCQA, exec summaries, deck storylines with action titles, board papers, emails to senior clients, chart choice, and handling tough questions in the room. Use to make something more executive, tighten a storyline, write an exec summary or board paper, or rehearse hostile Q&A. Not for status or steerco reports (use steering-report-writer), workshops (use workshop-designer) or a pre-release error check (use quality-review).
 ---
 
 # Executive communication

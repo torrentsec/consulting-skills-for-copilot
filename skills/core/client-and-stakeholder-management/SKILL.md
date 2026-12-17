@@ -1,6 +1,6 @@
 ---
 name: client-and-stakeholder-management
-description: Maps and manages clients and stakeholders: power/interest and political mapping, stance gaps, engagement and communications plans, change impact, resistance, pre-wiring hard messages, stakeholder interviews and primary research, managing up. Use when the user asks for a stakeholder map, comms plan, change impact assessment, interview guide, or help with a difficult client or sponsor. Not for writing the status report itself (use steering-report-writer).
+description: Maps and manages clients and stakeholders, covering power/interest and political mapping, stance gaps, engagement and communications plans, change impact, resistance, pre-wiring hard messages, stakeholder interviews and primary research, managing up. Use when the user asks for a stakeholder map, comms plan, change impact assessment, interview guide, or help with a difficult client or sponsor. Not for writing the status report itself (use steering-report-writer).
 ---
 
 # Client and stakeholder management

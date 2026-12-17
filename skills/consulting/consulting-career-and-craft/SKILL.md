@@ -1,6 +1,6 @@
 ---
 name: consulting-career-and-craft
-description: Building a consulting career and craft: career paths and promotion, learning habits, personal knowledge management, managing analysts and teams, resilience and wellbeing, and how consulting firm structures are changing. Use when the user asks for career advice in consulting, how to develop or manage junior staff, how to organise their knowledge, or how to sustain performance. Not a substitute for professional mental-health support. Not for interview preparation (use case-interview-prep).
+description: Consulting career and craft, covering career paths and promotion, learning habits, personal knowledge management, managing analysts and teams, resilience and wellbeing, and how consulting firm structures are changing. Use when the user asks for career advice in consulting, how to develop or manage junior staff, how to organise their knowledge, or how to sustain performance. Not a substitute for professional mental-health support. Not for interview preparation (use case-interview-prep).
 ---
 
 # Consulting career and craft
