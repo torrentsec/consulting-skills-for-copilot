@@ -45,6 +45,13 @@ Use `references/tom-dimensions.md` for prompts under each.
 
 **What good looks like:** `references/example-operating-model-designer.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Design principles**: 5–8 numbered principles, each one sentence.
+- **Options appraisal**: one short paragraph per option (what changes, pros, cons, risks, effort), then the weighted scoring table in step 4 with the recommendation marked.
+- **Recommended model**: one row per design dimension (dimension | design choice | principle it traces to), plus a slide description of the structure picture.
+- **Roadmap**: the wave table in step 6, with the first-90-day quick wins listed separately.
+- **Risks**: risk | people impact | mitigation | owner.
+
 ## Rules
 
 - No framework is the answer by itself. Name the framework choice as a means and justify it against the client's constraints. Hybrid is fine if justified.

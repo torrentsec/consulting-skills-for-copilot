@@ -37,6 +37,13 @@ State assumptions and test their sensitivity; use ranges, not point estimates; s
 
 **What good looks like:** `references/example-problem-solving-and-structuring.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Problem statement**: context, complication, the question and constraints, in four short lines.
+- **Issue tree**: the tree as an indented list, priority branches marked, each with its hypothesis and the analysis that would test it.
+- **Day 1 answer**: one sentence, then the hypothesis you'll try to kill and what would change your mind.
+- **Recommendation**: the answer first, then 2–4 MECE reasons with evidence, then value (definite vs derived) and the action plan: action | owner | timing | quick win or structural | risk.
+Match the depth to the ask: a quick question gets the statement, tree and Day 1 answer only.
+
 ## Rules
 - Check every issue tree for MECE: no overlapping branches, no missing ones.
 - A framework is a starting point, not the answer; adapt it to the client's question.

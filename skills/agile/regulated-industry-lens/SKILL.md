@@ -25,6 +25,11 @@ In regulated firms, agile designs succeed when Risk and Compliance can see that 
 
 **What good looks like:** `references/example-regulated-industry-lens.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Regulatory check**: the table in step 6, one row per requirement, gaps first; each requirement names its source or carries `[TO VERIFY]`.
+- **Accountability map**: new role | existing senior accountability or control owner | gap or overlap.
+- **Narrative**: 5–8 sentences for the client's CRO or CCO: whether the design is safe to proceed, the top gaps and who must confirm them.
+
 ## Rules
 - **Not legal or regulatory advice.** Recommend validation by the client's Compliance / Legal functions for anything material.
 - Regulation changes: state that the reference reflects the last review date in the file, and flag anything that may have moved since. Never invent rule numbers, deadlines or quotations; if unsure, say "to verify".

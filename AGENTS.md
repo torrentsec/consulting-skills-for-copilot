@@ -11,6 +11,7 @@ Shared rules for every skill (the skills don't repeat them):
 - Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
 - Check every calculation before presenting it, and give units.
 - Lead with the answer, then the reasons.
+- Each skill's `## Output` section says what done looks like: return that, with your assumptions listed. On a long task, say up front which decisions need the user and make reasonable, reversible assumptions for the rest.
 - Client facts (the client's numbers, people, terms, history, constraints) come only from the client's own files, a Client SME agent (`copilot/agents/client-sme.md`) or the user. Label anything else `[ASSUMPTION]`; never fill a client gap with what is typical of the sector.
 - Each reference file starts with a `> Last reviewed:` line. If it says `not yet` or is over 12 months old, treat its dated figures and regulatory statements as `[TO VERIFY]`.
 

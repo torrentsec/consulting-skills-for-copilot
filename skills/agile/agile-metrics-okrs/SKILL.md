@@ -37,6 +37,12 @@ Link the transformation to 3–5 benefit lines (e.g. time-to-market, cost of cha
 
 **What good looks like:** `references/example-agile-metrics-okrs.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Measurement framework**: the metric table in A (one row per metric, every row with an owner and a decision), then two lines on how team metrics roll up to portfolio views.
+- **OKRs**: per objective, the shape in B5, with any activity-based KR shown next to its outcome rewrite.
+- **Metrics critique**: metric | problem | behaviour it drives | replacement.
+- **Benefits**: benefit line | baseline | target | measurement method | attribution caveat.
+
 ## Rules
 - Never use velocity or story points to compare teams or as a productivity target.
 - Outcomes over outputs; trends over snapshots.

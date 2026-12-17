@@ -25,6 +25,8 @@ Routing and currency checks (skipped with --packs, because generated packs diffe
     skill, so neighbouring skills don't compete for the same request
   - (warning) SKILL.md doesn't restate a shared rule that lives once in the agent instructions
     (AGENTS.md, copilot/instructions-template.md); skills keep only rules specific to them
+  - (warning) SKILL.md has an '## Output' section saying what the skill returns, so the
+    agent knows what done looks like
   - (warning) every reference file carries a "> Last reviewed: YYYY-MM" line, or
     "> Last reviewed: not yet"; dates older than 18 months are flagged as stale
 
@@ -78,6 +80,8 @@ def check_routing_and_currency(skill, tag, desc, all_names, warnings, unreviewed
     for rule in SHARED_RULES:
         if rule in body:
             warnings.append(f"{tag}: SKILL.md restates the shared rule '{rule}'; it lives in AGENTS.md and the agent instructions, so keep only skill-specific rules")
+    if not re.search(r"^## Output\b", body, re.M):
+        warnings.append(f"{tag}: SKILL.md has no '## Output' section; say what the skill returns, so the agent knows what done looks like")
     others = [n for n in all_names if n != skill.name and re.search(r"\b" + re.escape(n) + r"\b", desc)]
     if not EXCLUSION_RE.search(desc) or not others:
         warnings.append(f"{tag}: description should end with a 'Not for ... (use <other-skill>)' clause naming the skill to use instead")

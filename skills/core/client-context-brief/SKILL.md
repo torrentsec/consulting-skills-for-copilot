@@ -83,6 +83,10 @@ Then **Words to avoid**:
 
 **What good looks like:** `references/example-client-context-brief.md` shows a full engagement manager → Client SME exchange in BRIEF mode for a fictional bank. Open it when unsure of the depth or format.
 
+## Output
+- **BRIEF**: the one-page shape under "BRIEF output shape", every client line with its source. It's done when each section is filled from the client files or says what's missing.
+- **GLOSSARY**: the two tables under "GLOSSARY output shape", each term with where it appears.
+
 ## Rules
 
 - **The client files are the evidence.** Cite the file (name, date, section) for every client fact. If a fact isn't in a file you opened, it isn't a client fact: label it `[ASSUMPTION]` or leave it out.

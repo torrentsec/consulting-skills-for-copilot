@@ -49,6 +49,11 @@ For a compact version of this method, including the article format, see `referen
 
 **What good looks like:** `references/example-executive-communication.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Exec summary, storyline, board paper, email or chart**: the shape listed in step 5, with the governing thought in the first sentence or title.
+- **Deck or document for a file**: the block structure in "When the user wants a file".
+- **Edit of the user's draft**: the rewrite, then a short list of what changed and why, checked against the editing checklist.
+
 ## Reference files
 
 Open a file only when the task needs it.

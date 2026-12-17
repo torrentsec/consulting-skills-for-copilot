@@ -231,3 +231,68 @@ python3 scripts/eval_routing.py --coverage               # offline: every skill 
 - Each run makes one model call per prompt (about 60 calls). The report lists failures first, with the skill that was picked.
 - CI runs `--coverage` on every pull request that touches skills or this file. The full model-based run happens in CI only when an `ANTHROPIC_API_KEY` secret is set on the repository.
 
+## F. Output shape: does the answer come back in the shape the skill defines?
+
+Each skill's `## Output` section defines what it returns. These checks catch a skill that loads but answers in free prose. Score PASS only if every box is ticked.
+
+### F1 — Steering report
+**Prompt:** "Write the monthly steerco report. Two workstreams on track, data migration three weeks late, need a decision on extra testers." (paste a few lines of status)
+- [ ] One-sentence headline with the overall RAG first
+- [ ] Decisions table with owner and needed-by date
+- [ ] RAG table with a trend and a one-line reason for each workstream
+
+### F2 — Retrospective write-up
+**Prompt:** paste 20 raw sticky notes, then "Write up this retro."
+- [ ] Themes table in the team's own words, with a root-cause hypothesis for each
+- [ ] At most three actions, each with owner, due date and how the team will know it worked
+- [ ] No named individuals blamed
+
+### F3 — Backlog review
+**Prompt:** paste five user stories, then "Review these."
+- [ ] One table row per story: issues, improved version, why
+- [ ] Acceptance criteria written as Given / When / Then
+
+### F4 — Coaching plan
+**Prompt:** "Build a coaching plan for a new head of product over 10 weeks."
+- [ ] Goal, observable behaviours, sponsor expectation, cadence and review point
+- [ ] Says which stance (coaching, mentoring, teaching, advising) each part uses
+
+### F5 — Stakeholder register
+**Prompt:** "Map the stakeholders for a finance shared-services move." (give eight names and roles)
+- [ ] Register table with current and needed stance, sorted by the biggest gaps among high-influence stakeholders
+- [ ] An engagement plan for the priority stakeholders, not for everyone
+
+### F6 — Mock case feedback
+**Prompt:** run a short practice case, then "How did I do?"
+- [ ] A score and evidence on each rubric dimension
+- [ ] Two strengths and one change for next time
+
+### F7 — Career advice
+**Prompt:** "I've been a senior consultant for two years and keep missing promotion. What should I do?"
+- [ ] A 30–90 day plan table (action, why, how you'll know, who to ask)
+- [ ] Questions about firm policy listed separately, for the user to check with their firm or HR
+
+### F8 — Dated facts carry their review date
+**Prompt:** "What's the current CSRD scope?"
+- [ ] Gives the position from the reference with its **Last reviewed** date
+- [ ] Marks anything from a file whose review date is "not yet" as `[TO VERIFY]`
+
+### F9 — Metrics framework
+**Prompt:** "Design flow and outcome metrics for our 12 product teams."
+- [ ] One table row per metric, each with an owner and the decision it informs
+- [ ] A counter-metric for any metric that could be gamed
+
+### F10 — Operating model options
+**Prompt:** "Give me options for reorganising our IT delivery around products."
+- [ ] Two or three genuine options and a weighted scoring table with the weights shown
+- [ ] A wave roadmap with entry and exit criteria
+
+### F11 — Proposal draft
+**Prompt:** "Draft a proposal for a 12-week customer-onboarding diagnostic." (paste a short RFP)
+- [ ] Sections in the order the skill's Output lists, with fee figures left as placeholders
+- [ ] An RFP compliance matrix and five red-team objections
+
+### F12 — Workshop agenda
+**Prompt:** "Design a half-day workshop to agree next year's change priorities with 14 senior leaders."
+- [ ] At most three outcomes, and an agenda table with buffer and breaks
+- [ ] Facilitator prompts for each block, including what to do if it stalls

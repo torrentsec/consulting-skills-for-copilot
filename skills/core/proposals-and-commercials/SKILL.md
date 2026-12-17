@@ -28,6 +28,11 @@ Mid-engagement scope changes: `references/scope-creep-advanced-governance.md`. N
 
 **What good looks like:** `references/example-proposals-and-commercials.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
+## Output
+- **Proposal draft**, in this order: executive summary; win themes (need → response → proof point); approach (phase | objectives | activities | deliverables | client involvement | duration | exit criteria); outcomes and measures; team and governance; assumptions, dependencies and exclusions; commercial structure with placeholders for figures.
+- **RFP compliance matrix**: requirement | where answered | gap.
+- **Red-team notes**: the five strongest objections and how the draft now answers each.
+
 ## Rules
 - Mirror the RFP's structure and terminology so evaluators can score easily.
 - Lead with the client's outcomes; present any method or framework as a means.
