@@ -1,8 +1,8 @@
 # Client SME: proposed pack placement
 
-A proposal only. The `layered-packs` branch hasn't been edited.
+Decided (December 2026); the `layered-packs` branch hasn't been edited. Apply the snippet below there.
 
-## Recommendation
+## Decision
 
 - **Collection: `core`.** Agreed: every engagement needs a Client SME, and the skills are sector- and practice-neutral. The four skills sit in `skills/core/` (12 skills now, under the cap of 20).
 - **Pack layer: a new `lead-client-sme` pack in the `lead` layer**, next to `lead-engagement-manager`, rather than in a `base` pack.
@@ -15,7 +15,7 @@ Base packs are meant for **every** agent. The Client SME skills only work in an 
 2. make specialists compete with the Client SME agent for client-context requests, against the EM recipe's rule "keep specialists specialist";
 3. add four descriptions to every agent's routing context for no benefit.
 
-"Every engagement needs it" is true of the **agent**. A lead pack is how the layered design already handles a role agent (the engagement manager). If you'd rather every agent could make light client-specific edits, the alternative is to add only `client-contextualiser` to `base-communication-and-stakeholders`. I'd still keep the other three in the lead pack.
+"Every engagement needs it" is true of the **agent**. A lead pack is how the layered design already handles a role agent (the engagement manager). Alternative considered and rejected: adding `client-contextualiser` to `base-communication-and-stakeholders`. Without the client site as knowledge, it can only decorate drafts with the client's name, and the team-wide client-facts rule already stops agents filling client gaps with sector norms.
 
 ## Snippet for `packs/packs.json` (layered-packs branch)
 

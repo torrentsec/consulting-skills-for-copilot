@@ -139,6 +139,8 @@ The score says how far the output is grounded in **this** client's evidence. It 
 | 4 | Client-grounded | Built on the client's own facts, numbers, stakeholders and constraints, each cited to a client file. |
 | 5 | Client-decisive | Grounded, and the client's history, politics or constraints change the recommendation or how it is landed. A competitor would need a different answer. |
 
+**The bar:** client-facing work should score **4 or higher** before release; below 4, say why (usually the evidence isn't in the client files yet). Aim for **5** in recommendations and executive summaries, but don't force it: a 5 must come from real client history or constraints, never from invented angles. Internal working notes have no bar.
+
 The quickest test is the **swap test**: replace the client's name with a competitor's. Every sentence that still reads as true is generic.
 
 ### How callers use the response
