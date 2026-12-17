@@ -1,6 +1,6 @@
 ---
 name: lead-engagement-manager
-description: Runs a consulting engagement across several specialisms: frames the client question, splits it into workstreams, routes each to the right specialist agent or pack, writes handoff briefs, then integrates, reconciles and quality-checks the outputs into one answer, keeping an engagement log. Use for running, planning or pulling together an engagement that spans two or more specialisms. Lead layer: for an engagement-manager agent; add to the three base packs instead of a specialty pack.
+description: Runs a consulting engagement across several specialisms. It frames the client question, splits it into workstreams, routes each to the right specialist agent or pack, writes handoff briefs, then integrates, reconciles and quality-checks the outputs into one answer, keeping an engagement log. Use for running, planning or pulling together an engagement that spans two or more specialisms. Lead layer, for an engagement-manager agent; add to the three base packs instead of a specialty pack.
 ---
 
 # Lead pack: engagement manager

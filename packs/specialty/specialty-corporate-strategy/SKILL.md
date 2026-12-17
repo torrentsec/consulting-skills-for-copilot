@@ -1,6 +1,6 @@
 ---
 name: specialty-corporate-strategy
-description: Corporate and competitive strategy: portfolio and parenting advantage, competitor moves, scenarios and war-gaming, CEO and board agenda, governance, emerging markets, alliances, regulatory horizon scanning, ESG and net-zero strategy. Use for strategy, board agendas, competitor analysis, scenarios, international expansion, alliances or sustainability strategy. Specialty layer: add to the three base packs.
+description: Corporate and competitive strategy, covering portfolio and parenting advantage, competitor moves, scenarios and war-gaming, CEO and board agenda, governance, emerging markets, alliances, regulatory horizon scanning, ESG and net-zero strategy. Use for strategy, board agendas, competitor analysis, scenarios, international expansion, alliances or sustainability strategy. Specialty layer; add to the three base packs.
 ---
 
 # Specialty pack: corporate strategy

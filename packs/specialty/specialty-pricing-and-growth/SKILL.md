@@ -1,6 +1,6 @@
 ---
 name: specialty-pricing-and-growth
-description: Pricing and commercial growth: value-based pricing, willingness to pay, price architecture and waterfalls, revenue management, sales force effectiveness, and product metrics and root-cause analysis of metric drops. Use when setting or reviewing prices, designing a pricing study, improving sales coverage, defining product metrics or diagnosing a drop. Specialty layer: add to the three base packs.
+description: Pricing and commercial growth, covering value-based pricing, willingness to pay, price architecture and waterfalls, revenue management, sales force effectiveness, and product metrics and root-cause analysis of metric drops. Use when setting or reviewing prices, designing a pricing study, improving sales coverage, defining product metrics or diagnosing a drop. Specialty layer; add to the three base packs.
 ---
 
 # Specialty pack: pricing and growth

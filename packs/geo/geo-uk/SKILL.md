@@ -1,6 +1,6 @@
 ---
 name: geo-uk
-description: UK context for consulting work: UK regulators and law that shape recommendations (corporate governance, fraud, data protection, employment and collective consultation, TUPE, cyber, AI, competition, IR35), UK public-sector procurement, social value, Green Book business cases and NISTA assurance, and UK conventions. Use when the client, the work or the audience is in the UK. Not legal advice. Geography layer: add to the base, specialty and industry packs.
+description: UK context for consulting work, covering UK regulators and law that shape recommendations (corporate governance, fraud, data protection, employment and collective consultation, TUPE, cyber, AI, competition, IR35), UK public-sector procurement, social value, Green Book business cases and NISTA assurance, and UK conventions. Use when the client, the work or the audience is in the UK. Not legal advice. Geography layer; add to the base, specialty and industry packs.
 ---
 
 # Geography pack: United Kingdom
