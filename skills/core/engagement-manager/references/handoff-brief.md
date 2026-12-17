@@ -31,6 +31,12 @@ CONTEXT
 - Situation: [the facts the specialist needs, in bullets]
 - Day 1 hypothesis for this branch: [what we currently think the answer is]
 
+CLIENT CONTEXT  ← from the Client SME, if one is in play; otherwise "none"
+- [Client fact, term or constraint the specialist needs] [SME request ID; client file]
+- Client terms to use / avoid: [...]
+- Use only these client facts. Anything else you assume about the client goes under
+  CLIENT CHECKS in your return.
+
 INPUTS PROVIDED
 - [Data, documents or earlier workstream outputs, with their IDs]
 
@@ -57,6 +63,7 @@ RETURN
 - [ ] Every shared number comes from the assumptions register, with its ID.
 - [ ] Only the client detail the specialist needs.
 - [ ] The return format matches what the integration step needs (same units, same time periods, same option names as other workstreams).
+- [ ] If a Client SME is in play, CLIENT CONTEXT carries the client facts, terms and constraints this question depends on, each with its SME request ID.
 
 ---
 
@@ -93,6 +100,13 @@ SOURCES
 
 FLAGS
 - Needs review by: [Risk / Legal / Compliance / HR / none]
+
+CLIENT FACTS USED
+- [Client fact] [from CLIENT CONTEXT, with its SME request ID]
+
+CLIENT CHECKS
+- [Client claims you made that weren't in CLIENT CONTEXT, labelled [ASSUMPTION],
+  and questions for the Client SME; "none" if none]
 ```
 
 ---
@@ -108,6 +122,7 @@ FLAGS
 | Sources | It cites a source that may not exist, or implies a source it can't name |
 | Format | It can't be combined with other workstreams without rework (units, periods, option names) |
 | Flags | It touches regulation, law, employment or tax and doesn't flag human review |
+| Client facts | It states client facts that aren't in CLIENT CONTEXT and aren't listed under CLIENT CHECKS (send its client checks to the Client SME, if one is in play) |
 
 Send it back **once** with the specific gap ("Your option B cost uses 1,200 FTE; the register says 1,150 [A2]. Rerun with A2 or explain the difference."). If the second return still falls short, use what is sound, record the gap in the engagement log and tell the user.
 

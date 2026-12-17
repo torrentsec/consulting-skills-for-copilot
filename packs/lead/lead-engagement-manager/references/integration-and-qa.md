@@ -56,6 +56,7 @@ Run these integration checks on the integrated draft, not on the pieces. They ar
 - [ ] The implementation path matches the design that was chosen.
 - [ ] Gaps where no specialist was in play are marked `[SPECIALIST GAP]`.
 - [ ] `[ILLUSTRATIVE]`, `[TO VERIFY]` and citations from specialist returns survived integration.
+- [ ] If a Client SME is in play: every client fact traces to an SME response or a client file, and the SME scored the integrated draft 4/5 or higher for client-specificity, or the draft says why not.
 
 ### 6. Get an independent review
 

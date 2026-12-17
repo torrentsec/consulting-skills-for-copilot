@@ -1,6 +1,6 @@
 # Consulting Skills for Copilot
 
-**Consulting skills for Microsoft Copilot agents, packaged in layers.** Every agent gets the same base packs; you add one specialty, one industry and one geography. 29 skills, bundled into 15 packs, that plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
+**Consulting skills for Microsoft Copilot agents, packaged in layers.** Every agent gets the same base packs; you add one specialty, one industry and one geography. 33 skills, bundled into 16 packs, that plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
 
 > Based on [claude-skill-management-consultant-B1](https://github.com/DogInfantry/claude-skill-management-consultant-B1) by DogInfantry. This fork restructures that knowledge base into Copilot-sized skills and adds an agile transformation suite. See `NOTICE`.
 
@@ -23,6 +23,8 @@ That's 6 skills per agent, within Agent Builder's limit of 8. Example: an agile 
 
 **Engagement manager agent.** To run engagements that cross specialisms, build one specialist agent per specialty and an engagement-manager agent that orchestrates them: 3 base packs + `lead-engagement-manager` + one industry + one geography, with the specialists connected in Copilot Studio. You uncomment the specialists in play in its instructions. See [`copilot/agents/engagement-manager.md`](copilot/agents/engagement-manager.md).
 
+**Client SME agent.** To make every deliverable specific to one client, build one Client SME agent per client engagement: 3 base packs + `lead-client-sme`, grounded only in that client's engagement SharePoint site. It briefs the team, rewrites generic drafts in the client's language, and reads work as the client's stakeholders would. Consultants and agents work with it as they produce their results; the engagement manager brokers client context for its specialist agents. See [`copilot/agents/client-sme.md`](copilot/agents/client-sme.md) and [docs/client-sme-setup.md](docs/client-sme-setup.md).
+
 ## Quick start (Copilot Studio or Agent Builder)
 
 1. **Choose your packs** from `packs/` using the table above.
@@ -43,6 +45,10 @@ Use packs for layered agents and wherever the 8-skill limit applies. Use individ
 | Skill | Use it for | Files |
 |---|---|---|
 | [`client-and-stakeholder-management`](skills/core/client-and-stakeholder-management/SKILL.md) | Stakeholder maps, comms plans, change impact, difficult clients | 10 |
+| [`client-context-brief`](skills/core/client-context-brief/SKILL.md) | Client SME: one-page client brief or client glossary from the client's SharePoint files; client dossier template | 3 |
+| [`client-contextualiser`](skills/core/client-contextualiser/SKILL.md) | Client SME: rewrite a generic draft in the client's language, evidence and constraints, with a client-specificity score | 2 |
+| [`client-gap-check`](skills/core/client-gap-check/SKILL.md) | Client SME: what we don't know about the client yet, and the questions to ask | 2 |
+| [`client-stakeholder-review`](skills/core/client-stakeholder-review/SKILL.md) | Client SME: read a deliverable as named client stakeholders would | 2 |
 | [`engagement-manager`](skills/core/engagement-manager/SKILL.md) | Orchestrate specialist agents: workstreams, handoff briefs, integration and QA, engagement log | 4 |
 | [`executive-communication`](skills/core/executive-communication/SKILL.md) | Pyramid principle, exec summaries, storylines, board papers | 12 |
 | [`knowledge-base-first`](skills/core/knowledge-base-first/SKILL.md) | Search your firm's own material first, cite it, flag gaps | 1 |
@@ -101,22 +107,22 @@ The `scripts/` folder is for the repository's own maintenance. GitHub runs those
 ## Repo layout
 
 ```
-skills/            the source: 29 individual skills
-├── core/          8 skills any consultant uses
+skills/            the source: 33 individual skills
+├── core/          12 skills any consultant uses
 ├── agile/         8 agile and transformation skills
 ├── consulting/   12 management consulting skills
 └── geo/           1 geography skill (UK)
 packs/             generated layered packs (don't edit by hand)
 ├── packs.json     which skills go in which pack
 ├── base/          3 packs every agent gets
-├── lead/          1 pack for an engagement-manager agent
+├── lead/          2 packs: engagement manager, Client SME
 ├── specialty/     7 packs, choose one
 ├── industry/      2 packs, choose one
 ├── geo/           1 pack, choose one
 └── extras/        1 optional pack
 copilot/
 ├── instructions-template.md   agent instructions to paste into Copilot
-└── agents/                    how to build a layered agent, and an engagement-manager agent
+└── agents/                    how to build a layered agent, an engagement-manager agent and a Client SME agent
 docs/              install guide, skill map, evals, frameworks and case-study guides
 examples/          demo deliverables (PDF, Excel, HTML) and eval fixtures; not part of any skill
 scripts/           validate_skills.py, eval_routing.py (routing tests), check_provenance.py, build_packs.py; GitHub runs them, and they are not needed to use the skills

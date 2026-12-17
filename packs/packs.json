@@ -22,6 +22,11 @@
       "title": "Lead pack: engagement manager",
       "description": "Runs a consulting engagement across several specialisms: frames the client question, splits it into workstreams, routes each to the right specialist agent or pack, writes handoff briefs, then integrates, reconciles and quality-checks the outputs into one answer, keeping an engagement log. Use for running, planning or pulling together an engagement that spans two or more specialisms. Lead layer: for an engagement-manager agent; add to the three base packs instead of a specialty pack.",
       "skills": ["core/engagement-manager"]
+    },
+    "lead-client-sme": {
+      "title": "Lead pack: client SME",
+      "description": "The client's expert on the team, grounded in one client's engagement SharePoint site: one-page client briefs and the client glossary, rewriting generic drafts in the client's language and evidence with a client-specificity score, reading deliverables as named client stakeholders would, and finding gaps and questions for the client. Lead layer: for a Client SME agent, one per client; add to the base packs, not to specialist agents.",
+      "skills": ["core/client-context-brief", "core/client-contextualiser", "core/client-stakeholder-review", "core/client-gap-check"]
     }
   },
   "specialty": {
