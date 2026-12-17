@@ -1,6 +1,6 @@
 # Playbook: uk-consulting-context
 
-> Use when: UK context for consulting work, covering UK regulators and law that shape recommendations (governance, fraud, data protection, employment, cyber, AI, competition), UK public-sector procurement, business cases and assurance (Procurement Act 2023, social value, Green Book five case model, NISTA gate reviews), and UK writing and number conventions. Use when the client, work or audience is in the UK. Not for UK/EU financial-services regulation of agile models (use regulated-industry-lens). Not legal advice.
+> Use when: UK context for consulting work, covering UK regulators and law that shape recommendations (governance, fraud, data protection, employment, cyber, AI, competition), UK public-sector procurement, business cases and assurance (Procurement Act 2023, social value, Green Book five case model, NISTA gate reviews), and UK writing and number conventions. For a client, work or audience in the UK. Not for UK/EU financial-services regulation of agile models (use regulated-industry-lens). Not legal advice.
 
 # UK consulting context
 
