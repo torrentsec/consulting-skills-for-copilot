@@ -46,6 +46,10 @@ A handoff passes an **output**, not the conversation. The receiving skill should
 | transformation-delivery | steering-report-writer | Programme status, benefits register and RAID for the period |
 | any produce skill | quality-review | Only the draft, the brief (audience, decision, release level) and the sources |
 | quality-review | the author | Severity-rated findings and a release verdict; the author fixes, the reviewer doesn't rewrite |
+| engagement-manager | Client SME (client-context-brief, client-contextualiser, client-stakeholder-review, client-gap-check) | An SME REQUEST: mode, artefact, audience, stakeholder, objective (`docs/client-sme-handoff.md`) |
+| Client SME | engagement-manager | An SME RESPONSE: output, client-specificity score, sources, assumptions, open questions for the client, risks |
+| client-gap-check | client-context-brief | Answered questions, for the team to add to the client dossier |
+| client-stakeholder-review | client-and-stakeholder-management | Evidence-based stakeholder reactions, when the team needs a full stakeholder map or comms plan |
 
 ## 4. Roles: author and reviewer
 

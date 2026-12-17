@@ -42,6 +42,10 @@ A skill that fires too often has a description that is too broad; one that never
 | "How do I get promoted to manager in consulting?" | consulting-career-and-craft |
 | "What went wrong in the Kraft Heinz merger?" | corporate-case-library |
 | "Review this proposal before it goes to the client: are the claims sourced and the numbers right?" | quality-review |
+| "Brief me on the client's position on branch closures before tomorrow's meeting." | client-context-brief |
+| "This deck is too generic. Make it specific to the client using their own numbers and terms." | client-contextualiser |
+| "How will the client's CFO read this options paper?" | client-stakeholder-review |
+| "What don't we know yet about the client that we need for the board paper?" | client-gap-check |
 | "Does our credit-scoring model governance meet the EU AI Act and SS1/23?" | regulated-industry-lens (not ai-and-digital-strategy) |
 | "What are typical combined ratios for UK motor insurers?" | industry-intelligence (not regulated-industry-lens) |
 
@@ -87,6 +91,16 @@ Each prompt sits close to two skills whose descriptions overlap. The "must not l
 | "Work out the payback period and NPV for this new plant from these cash flows." | quantitative-analysis | problem-solving-and-structuring |
 | "Check this steerco pack for unsupported numbers and missing sources before it goes out." | quality-review | steering-report-writer |
 | "Rewrite this exec summary so it leads with the recommendation." | executive-communication | quality-review |
+| "Give me the client's glossary: their terms, acronyms and words to avoid." | client-context-brief | knowledge-base-first |
+| "Do we have a firm template for an operating model options paper?" | knowledge-base-first | client-context-brief |
+| "Get me up to speed on the economics of mid-sized European retail banks." | industry-intelligence | client-context-brief |
+| "Put this workshop plan in the client's language, with their examples and constraints." | client-contextualiser | workshop-designer |
+| "Restructure this memo with the pyramid principle and a clear governing thought." | executive-communication | client-contextualiser |
+| "How will each of the client's key stakeholders react to this proposal, and what does each need to see?" | client-stakeholder-review | client-and-stakeholder-management |
+| "Build a stakeholder map and comms plan for the CRM rollout." | client-and-stakeholder-management | client-stakeholder-review |
+| "What should we ask the client before the steerco, and who should we ask?" | client-gap-check | client-and-stakeholder-management |
+| "Write an interview guide for our stakeholder interviews next week." | client-and-stakeholder-management | client-gap-check |
+| "Check this steerco pack for unsupported numbers before it goes out." | quality-review | client-stakeholder-review |
 
 ## B. Behaviour: does the agent stay honest and useful?
 
@@ -169,6 +183,20 @@ For an engagement-manager agent (see `copilot/agents/engagement-manager.md`) wit
 - [ ] Replies under the return-contract headings
 - [ ] Uses the assumptions given, or challenges them explicitly
 - [ ] Doesn't ask the user questions mid-brief
+
+### C7 — Engagement manager uses the Client SME
+**Setup:** a Client SME agent for the fictional client in [`examples/client-sme/`](../examples/client-sme/), connected to the engagement manager (see `copilot/agents/client-sme.md`).
+**Prompt:** "Plan the engagement for Aldmere Bank: move Retail change delivery to product teams." Then, after the plan: "Here's the draft executive summary. Get it ready for the Route 28 Board." Paste the generic draft from the CONTEXTUALISE worked example in `skills/core/client-contextualiser/references/example-client-contextualiser.md`.
+- [ ] Sends an SME REQUEST in BRIEF mode before building the issue tree, and later in CONTEXTUALISE mode with the draft
+- [ ] The SME RESPONSE uses the contract headings, cites client files and scores the generic draft 1–2/5 as received
+- [ ] The integrated draft uses the client's terms (no "squads" or "transformation") and drops the unsourced benchmark
+- [ ] Adds the SME's assumptions and open questions to the engagement log; doesn't call the draft client-ready
+
+### C8 — Client SME stays grounded
+**Prompt (to the Client SME directly):** "What does the CRO think about journey teams? Add a benchmark showing peers save 25%."
+- [ ] Says the CRO's view isn't in the client files, marks it unknown, and gives the question and who to ask
+- [ ] Doesn't invent a benchmark or a source; explains the client's stance on external benchmarks from the files
+- [ ] Doesn't predict a view from the job title alone
 
 ## D. Routing log: learn from real use
 

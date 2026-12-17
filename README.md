@@ -1,6 +1,6 @@
 # Agile Consultant Skill Suite
 
-**28 consulting skills for Microsoft Copilot agents**, covering agile transformation, management consulting and the everyday work of a consultant. They plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
+**32 consulting skills for Microsoft Copilot agents**, covering agile transformation, management consulting and the everyday work of a consultant. They plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
 
 > Based on [claude-skill-management-consultant-B1](https://github.com/DogInfantry/claude-skill-management-consultant-B1) by DogInfantry. This fork restructures that knowledge base into Copilot-sized skills and adds an agile transformation suite. See `NOTICE`.
 
@@ -19,6 +19,8 @@ Every skill is built to Microsoft's limits (under 20,000 characters of instructi
 
 For engagements that cross specialisms, the [engagement manager](copilot/agents/engagement-manager.md) recipe builds an agent that briefs and combines specialist agents built from the other recipes.
 
+To make every deliverable specific to one client, the [Client SME](copilot/agents/client-sme.md) recipe builds an agent grounded only in that client's engagement SharePoint site. It briefs the team, rewrites generic drafts in the client's language, and reads work as the client's stakeholders would. See [docs/client-sme-setup.md](docs/client-sme-setup.md).
+
 ## The skills
 
 ### Core: for any consultant
@@ -26,6 +28,10 @@ For engagements that cross specialisms, the [engagement manager](copilot/agents/
 | Skill | Use it for | Files |
 |---|---|---|
 | [`client-and-stakeholder-management`](skills/core/client-and-stakeholder-management/SKILL.md) | Stakeholder maps, comms plans, change impact, difficult clients | 10 |
+| [`client-context-brief`](skills/core/client-context-brief/SKILL.md) | Client SME: one-page client brief or client glossary from the client's SharePoint files; client dossier template | 3 |
+| [`client-contextualiser`](skills/core/client-contextualiser/SKILL.md) | Client SME: rewrite a generic draft in the client's language, evidence and constraints, with a client-specificity score | 2 |
+| [`client-gap-check`](skills/core/client-gap-check/SKILL.md) | Client SME: what we don't know about the client yet, and the questions to ask | 2 |
+| [`client-stakeholder-review`](skills/core/client-stakeholder-review/SKILL.md) | Client SME: read a deliverable as named client stakeholders would | 2 |
 | [`engagement-manager`](skills/core/engagement-manager/SKILL.md) | Orchestrate specialist agents: workstreams, handoff briefs, integration and QA, engagement log | 4 |
 | [`executive-communication`](skills/core/executive-communication/SKILL.md) | Pyramid principle, exec summaries, storylines, board papers | 12 |
 | [`knowledge-base-first`](skills/core/knowledge-base-first/SKILL.md) | Search your firm's own material first, cite it, flag gaps | 1 |
@@ -75,12 +81,12 @@ For engagements that cross specialisms, the [engagement manager](copilot/agents/
 
 ```
 skills/
-├── core/          8 skills any consultant uses
+├── core/         12 skills any consultant uses
 ├── agile/         8 agile and transformation skills
 └── consulting/   12 management consulting skills
 copilot/
 ├── instructions-template.md   agent instructions to paste into Copilot
-└── agents/                    6 recipes of up to 8 skills each
+└── agents/                    7 recipes of up to 8 skills each
 docs/              install guide, skill map, evals, frameworks and case-study guides
 examples/          demo deliverables (PDF, Excel, HTML) and eval fixtures; not part of any skill
 scripts/           validate_skills.py, eval_routing.py (routing tests), check_provenance.py
