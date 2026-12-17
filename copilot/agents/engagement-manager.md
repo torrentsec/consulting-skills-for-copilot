@@ -39,7 +39,7 @@ Don't add specialist skills to the EM agent in a multi-agent setup; the connecte
 | Specialists available | As many as you connect | As many skills as you add (Copilot Studio allows 100) |
 | Good for | A practice running mixed engagements | Trying the pattern |
 
-Agent Builder allows only 8 skills and doesn't offer agent-to-agent orchestration `[TO VERIFY against current Microsoft documentation]`. There, drop `quantitative-analysis` and `proposals-and-commercials` from the list above and add the two specialist skills you need most. For more, use the `layered-packs` branch, where the specialisms are bundled into packs.
+Agent Builder allows only 8 skills and doesn't offer agent-to-agent orchestration `[TO VERIFY against current Microsoft documentation]`. There, drop `quantitative-analysis` and `proposals-and-commercials` from the list above and add the two specialist skills you need most.
 
 ## Specialist agents
 

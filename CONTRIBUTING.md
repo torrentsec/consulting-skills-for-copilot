@@ -35,8 +35,7 @@ These are the strictest common limits across Microsoft Copilot, GitHub Copilot a
 - Lowercase file names with hyphens; UTF-8; LF line endings.
 - Mention each reference file in `SKILL.md` at the step where it's needed, as `` `references/<file>.md` ``. To point to a file in another skill, name the skill instead of using a path.
 - Every reference file has a review line under its title: `> Last reviewed: YYYY-MM` once someone has checked its dated facts against current sources, or `> Last reviewed: not yet`. Update the date whenever you check the facts. The agent treats `not yet` and dates over 12 months old as `[TO VERIFY]`; the validator warns when a date is over 18 months old.
-- Each skill has a worked example, `references/example-<skill-name>.md`: one typical request and a good answer in the skill's output shape, with every figure labelled `[ILLUSTRATIVE]`. The skill name in the file name keeps it unique when packs combine skills. Exception: `industry-intelligence` keeps its example inline, because the industry packs include only listed reference files.
-- If you add a reference file to `industry-intelligence`, also add it to `packs/packs.json` on the `layered-packs` branch, or the pack sync fails.
+- Each skill has a worked example, `references/example-<skill-name>.md`: one typical request and a good answer in the skill's output shape, with every figure labelled `[ILLUSTRATIVE]`. The skill name in the file name keeps it unique. Exception: `industry-intelligence` keeps its example inline.
 
 The validator **warns** (and CI shows the warning) when a description has no "Not for … (use X)" clause naming another skill, or a reference file has no review line. Keep `main` at zero warnings.
 
@@ -78,7 +77,7 @@ Also:
 - Show the output you expect: a table layout, an example, a template.
 - Label example numbers `[ILLUSTRATIVE]` and unverified facts `[TO VERIFY]`. Name sources and dates for benchmarks.
 - Be honest about provenance: never tell the agent to hide where material came from.
-- If you add a skill, add a routing prompt for it to `docs/evals.md` table A, and near-miss prompts to table A2 for any neighbour it could be confused with. `python3 scripts/eval_routing.py --coverage` fails if a skill has no prompt. Check whether an agent recipe in `copilot/agents/` should include it (max 8 skills per recipe). Add it to a pack in `packs/packs.json` on the `layered-packs` branch, or the pack sync fails.
+- If you add a skill, add a routing prompt for it to `docs/evals.md` table A, and near-miss prompts to table A2 for any neighbour it could be confused with. `python3 scripts/eval_routing.py --coverage` fails if a skill has no prompt. Check whether an agent recipe in `copilot/agents/` should include it (max 8 skills per recipe).
 
 ## Reference file structure (industry and topic primers)
 

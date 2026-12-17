@@ -97,7 +97,6 @@ scripts/           validate_skills.py, eval_routing.py (routing tests), check_pr
 | Branch | What it holds |
 |---|---|
 | `main` | The individual skills: the source of truth |
-| `layered-packs` | The same skills bundled into layered packs (base, specialty, industry, geography), generated from `main` |
 | `original-upstream` | The original project exactly as forked, for reference |
 | `agile-suite-v1` | The first version of the agile suite, before the Copilot redraft |
 
