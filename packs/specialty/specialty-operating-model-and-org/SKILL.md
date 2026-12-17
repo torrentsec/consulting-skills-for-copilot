@@ -1,6 +1,6 @@
 ---
 name: specialty-operating-model-and-org
-description: Operating model and organisation design: target operating models, scaling options and transition roadmaps, cost transformation, spans and layers, zero-based design, decision rights (RAPID, DACI), capability assessment and functional deep dives. Use when the user is designing or reviewing an operating model or organisation, cutting cost, or clarifying who decides what. Specialty layer: add to the three base packs.
+description: Operating model and organisation design, covering target operating models, scaling options and transition roadmaps, cost transformation, spans and layers, zero-based design, decision rights (RAPID, DACI), capability assessment and functional deep dives. Use when the user is designing or reviewing an operating model or organisation, cutting cost, or clarifying who decides what. Specialty layer; add to the three base packs.
 ---
 
 # Specialty pack: operating model and organisation design

@@ -1,6 +1,6 @@
 ---
 name: specialty-transformation-delivery
-description: Delivering large transformation programmes: programme architecture and workstreams, transformation office and PMO, implementation and 100-day plans, governance, dependencies, benefits registers and realisation tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register or planning implementation. Specialty layer: add to the three base packs.
+description: Delivering large transformation programmes, covering programme architecture and workstreams, transformation office and PMO, implementation and 100-day plans, governance, dependencies, benefits registers and realisation tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register or planning implementation. Specialty layer; add to the three base packs.
 ---
 
 # Specialty pack: transformation delivery

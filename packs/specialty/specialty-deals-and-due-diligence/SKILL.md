@@ -1,6 +1,6 @@
 ---
 name: specialty-deals-and-due-diligence
-description: M&A and transactions: PE investment theses, commercial and operational due diligence, data rooms, deal terms, cross-border execution, synergy modelling, post-merger integration, distressed restructuring, plus a library of real M&A and governance-failure cases as precedents. Use for a deal, diligence, 100-day plan, integration, synergies, turnaround or a deal precedent. Not legal or investment advice. Specialty layer: add to the three base packs.
+description: M&A and transactions, covering PE investment theses, commercial and operational due diligence, data rooms, deal terms, cross-border execution, synergy modelling, post-merger integration, distressed restructuring, plus a library of real M&A and governance-failure cases as precedents. Use for a deal, diligence, 100-day plan, integration, synergies, turnaround or a deal precedent. Not legal or investment advice. Specialty layer; add to the three base packs.
 ---
 
 # Specialty pack: deals and due diligence

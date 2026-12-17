@@ -1,6 +1,6 @@
 ---
 name: specialty-agile
-description: Agile and product transformation: maturity assessments and discovery diagnostics, agile and product operating models, retrospectives and team health checks, quarterly or PI planning, backlog and story coaching, OKRs and flow metrics, and leadership coaching. Use for any agile, Scrum, Kanban, SAFe, product operating model, team coaching or ways-of-working request. Specialty layer: add to the three base packs.
+description: Agile and product transformation, covering maturity assessments and discovery diagnostics, agile and product operating models, retrospectives and team health checks, quarterly or PI planning, backlog and story coaching, OKRs and flow metrics, and leadership coaching. Use for any agile, Scrum, Kanban, SAFe, product operating model, team coaching or ways-of-working request. Specialty layer; add to the three base packs.
 ---
 
 # Specialty pack: agile transformation
