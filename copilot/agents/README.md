@@ -9,11 +9,18 @@ Every consultant agent gets the same foundation, then you choose what makes it s
 | 3. Industry | **One** | `industry-financial-services`, `industry-cross-sector` (all other sectors until they get their own pack) |
 | 4. Geography | **One** | `geo-uk` |
 | Lead (engagement manager only) | **Instead of a specialty** | `lead-engagement-manager` |
+| Lead (Client SME only, one per client) | **Instead of specialty, industry and geography** | `lead-client-sme` |
 | Optional | Any | `extras-case-interview-and-career` |
 
 That's **6 skills per agent**, inside Agent Builder's limit of 8, leaving room for a second specialty or the extras pack. Copilot Studio allows up to 100 skills, so there you can add more specialties.
 
 The packs are in `packs/<layer>/<pack>/`. Each is one skill: a short router (`SKILL.md`) plus the bundled skills' playbooks and reference files.
+
+The **Client SME** is different again: build **one per client engagement** from the 3 base packs + `lead-client-sme`, with that client's SharePoint site as its only knowledge. The full recipe is in [client-sme.md](client-sme.md). The whole team works with it as they produce their results (contract and working rhythm: [`docs/client-sme-handoff.md`](../../docs/client-sme-handoff.md)):
+
+- **Consultants** use it directly: a brief before drafting, then contextualise and review before sharing.
+- **Specialist agents connected to an engagement manager** get client context through the EM, because connected agents can't be chained. Their briefs carry a CLIENT CONTEXT section, and their returns list CLIENT FACTS USED and CLIENT CHECKS. The specialist return contract in `copilot/instructions-template.md` includes both.
+- **Specialist agents used on their own** can add the Client SME as a connected agent, but only if they aren't also connected to an EM.
 
 **Add a reviewer.** For work that leaves the team, build a small separate *reviewer* agent from the three base packs (`quality-review` is in `base-communication-and-stakeholders`). A reviewer that didn't write the draft, and gets only the draft, the brief and the sources, catches more than the author re-reading their own work. Connect it to the engagement manager, or open it in its own conversation.
 
@@ -41,6 +48,7 @@ Paste these into the `[ROLE]` and `[MAIN TASKS]` brackets of [`copilot/instructi
 | `specialty-deals-and-due-diligence` | deals and due diligence consultant | commercial and operational due diligence, investment theses, synergy cases, 100-day plans, integration and turnaround planning, deal precedents |
 | `specialty-transformation-delivery` | transformation delivery lead | programme set-up and rescue, transformation office and PMO, benefits registers, implementation plans, steerco reporting |
 | `lead-engagement-manager` | engagement manager | framing the client question, planning workstreams, briefing specialist agents, reconciling their answers, engagement log and steerco reporting |
+| `lead-client-sme` | Use the Client SME instruction block in [client-sme.md](client-sme.md) instead of the template | |
 
 ## Engagement manager agent
 

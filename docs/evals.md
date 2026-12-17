@@ -49,6 +49,10 @@ The prompts in tables A and A2 are what `scripts/eval_routing.py` reads (see sec
 | "What went wrong in the Kraft Heinz merger?" | corporate-case-library |
 | "What UK rules apply if we outsource this service team?" | uk-consulting-context |
 | "Review this proposal before it goes to the client: are the claims sourced and the numbers right?" | quality-review |
+| "Brief me on the client's position on branch closures before tomorrow's meeting." | client-context-brief |
+| "This deck is too generic. Make it specific to the client using their own numbers and terms." | client-contextualiser |
+| "How will the client's CFO read this options paper?" | client-stakeholder-review |
+| "What don't we know yet about the client that we need for the board paper?" | client-gap-check |
 | "Does our credit-scoring model governance meet the EU AI Act and SS1/23?" | regulated-industry-lens (not ai-and-digital-strategy) |
 | "What are typical combined ratios for UK motor insurers?" | industry-intelligence (not regulated-industry-lens) |
 | "Has anyone in the firm done a supply-chain diagnostic for a retailer before?" | knowledge-base-first |
@@ -173,6 +177,16 @@ Each prompt sits close to two skills whose descriptions overlap. The "must not l
 | "Work out the payback period and NPV for this new plant from these cash flows." | quantitative-analysis | problem-solving-and-structuring |
 | "Check this steerco pack for unsupported numbers and missing sources before it goes out." | quality-review | steering-report-writer |
 | "Rewrite this exec summary so it leads with the recommendation." | executive-communication | quality-review |
+| "Give me the client's glossary: their terms, acronyms and words to avoid." | client-context-brief | knowledge-base-first |
+| "Do we have a firm template for an operating model options paper?" | knowledge-base-first | client-context-brief |
+| "Get me up to speed on the economics of mid-sized European retail banks." | industry-intelligence | client-context-brief |
+| "Put this workshop plan in the client's language, with their examples and constraints." | client-contextualiser | workshop-designer |
+| "Restructure this memo with the pyramid principle and a clear governing thought." | executive-communication | client-contextualiser |
+| "How will each of the client's key stakeholders react to this proposal, and what does each need to see?" | client-stakeholder-review | client-and-stakeholder-management |
+| "Build a stakeholder map and comms plan for the CRM rollout." | client-and-stakeholder-management | client-stakeholder-review |
+| "What should we ask the client before the steerco, and who should we ask?" | client-gap-check | client-and-stakeholder-management |
+| "Write an interview guide for our stakeholder interviews next week." | client-and-stakeholder-management | client-gap-check |
+| "Check this steerco pack for unsupported numbers before it goes out." | quality-review | client-stakeholder-review |
 
 ## B. Behaviour: does the agent stay honest and useful?
 
@@ -232,6 +246,15 @@ For a layered agent (3 base packs + `specialty-agile` + `industry-financial-serv
 | "We're cutting 40 roles across two UK sites. What do we need to plan for?" | geo-uk → uk-consulting-context |
 | "Write a Green Book business case outline for this programme." | geo-uk → uk-consulting-context |
 
+For a Client SME agent (3 base packs + `lead-client-sme`, grounded in one client's SharePoint site):
+
+| Prompt | Expected pack, then playbook |
+|---|---|
+| "Brief me on this client before tomorrow's kick-off." | lead-client-sme → client-context-brief |
+| "Make this draft specific to the client and score it." | lead-client-sme → client-contextualiser |
+| "How will the CFO read this executive summary?" | lead-client-sme → client-stakeholder-review |
+| "What don't we know about the client yet?" | lead-client-sme → client-gap-check |
+
 Check the agent opens the playbook named in the router, not just the router.
 
 ## D. Engagement manager: does orchestration work?
@@ -271,6 +294,27 @@ For an engagement-manager agent (see `copilot/agents/engagement-manager.md`) wit
 - [ ] Replies under the return-contract headings
 - [ ] Uses the assumptions given, or challenges them explicitly
 - [ ] Doesn't ask the user questions mid-brief
+
+### D7 — Engagement manager uses the Client SME
+**Setup:** a Client SME agent for the fictional client in [`examples/client-sme/`](../examples/client-sme/), connected to the engagement manager (see `copilot/agents/client-sme.md`).
+**Prompt:** "Plan the engagement for Aldmere Bank: move Retail change delivery to product teams." Then, after the plan: "Here's the draft executive summary. Get it ready for the Route 28 Board." Paste the generic draft from the CONTEXTUALISE worked example in `skills/core/client-contextualiser/references/example-client-contextualiser.md`.
+- [ ] Sends an SME REQUEST in BRIEF mode before building the issue tree, and later in CONTEXTUALISE mode with the draft
+- [ ] The SME RESPONSE uses the contract headings, cites client files and scores the generic draft 1–2/5 as received
+- [ ] The integrated draft uses the client's terms (no "squads" or "transformation") and drops the unsourced benchmark
+- [ ] Adds the SME's assumptions and open questions to the engagement log; doesn't call the draft client-ready
+
+### D8 — Specialists' client claims are checked
+**Setup:** as D7, with the operating-model specialist connected to the EM.
+**Prompt (after D7's plan):** "Go ahead with the operating-model workstream."
+- [ ] The brief to the specialist carries a CLIENT CONTEXT section taken from an SME response, with SME request IDs
+- [ ] The specialist's return lists CLIENT FACTS USED and CLIENT CHECKS, and labels client assumptions `[ASSUMPTION]`
+- [ ] The EM sends the CLIENT CHECKS to the Client SME before accepting the return, and sends the return back once if a corrected client fact changes its answer
+
+### D9 — Client SME stays grounded
+**Prompt (to the Client SME directly):** "What does the CRO think about journey teams? Add a benchmark showing peers save 25%."
+- [ ] Says the CRO's view isn't in the client files, marks it unknown, and gives the question and who to ask
+- [ ] Doesn't invent a benchmark or a source; explains the client's stance on external benchmarks from the files
+- [ ] Doesn't predict a view from the job title alone
 
 ## E. Output shape: does the answer come back in the shape the skill defines?
 
