@@ -1,6 +1,6 @@
 ---
 name: strategy-and-corporate-agenda
-description: Corporate and competitive strategy: portfolio and parenting advantage, competitor moves, scenarios and war-gaming, CEO and board agenda, governance, emerging markets, alliances, regulatory horizon scanning, ESG and net-zero strategy. Use when the user is working on strategy, a board agenda, competitor analysis, scenarios, international expansion, alliances or sustainability strategy. Not for pricing (use pricing-growth-and-product) or deals (use deals-and-due-diligence).
+description: Corporate and competitive strategy, covering portfolio and parenting advantage, competitor moves, scenarios and war-gaming, CEO and board agenda, governance, emerging markets, alliances, regulatory horizon scanning, ESG and net-zero strategy. Use when the user is working on strategy, a board agenda, competitor analysis, scenarios, international expansion, alliances or sustainability strategy. Not for pricing (use pricing-growth-and-product) or deals (use deals-and-due-diligence).
 ---
 
 # Strategy and the corporate agenda

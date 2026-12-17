@@ -1,6 +1,6 @@
 ---
 name: deals-and-due-diligence
-description: M&A and transaction work: private equity context and investment theses, commercial and operational due diligence, data-room reading, deal terms and SPA benchmarks, cross-border execution, synergy modelling, post-merger integration, and restructuring of distressed companies. Use for a deal, a due diligence, a 100-day plan, integration planning, synergy validation, or a turnaround. Not legal, tax or investment advice. Not for lessons from past deals (use corporate-case-library).
+description: M&A and transaction work, covering private equity context and investment theses, commercial and operational due diligence, data-room reading, deal terms and SPA benchmarks, cross-border execution, synergy modelling, post-merger integration, and restructuring of distressed companies. Use for a deal, a due diligence, a 100-day plan, integration planning, synergy validation, or a turnaround. Not legal, tax or investment advice. Not for lessons from past deals (use corporate-case-library).
 ---
 
 # Deals and due diligence

@@ -1,6 +1,6 @@
 ---
 name: engagement-manager
-description: Runs an engagement across specialisms: frames the client question, splits it into workstreams, routes each to a specialist agent or pack with a handoff brief, then reconciles and quality-checks the outputs into one answer. Use for "run this engagement", "plan the workstreams", "pull the outputs together" or any request spanning two or more specialisms. Not for single-specialism tasks (use that skill), steerco reports (steering-report-writer) or the client's own PMO (transformation-delivery).
+description: Runs an engagement across specialisms. It frames the client question, splits it into workstreams, routes each to a specialist agent or pack with a handoff brief, then reconciles and quality-checks the outputs into one answer. Use for "run this engagement", "plan the workstreams", "pull the outputs together" or any request spanning two or more specialisms. Not for single-specialism tasks (use that skill), steerco reports (steering-report-writer) or the client's own PMO (transformation-delivery).
 ---
 
 # Engagement manager

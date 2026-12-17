@@ -1,6 +1,6 @@
 ---
 name: client-gap-check
-description: Finds what the team doesn't yet know about the client that the work needs: gaps, stale facts and conflicts in the client files and dossier, ranked by impact, with questions and who to ask. Use for "what don't we know", "what should we ask the client", "is the dossier up to date", or MODE: GAP-CHECK. Not for interview guides for stakeholder research (use client-and-stakeholder-management) or gaps in the firm's own material (use knowledge-base-first).
+description: Finds what the team doesn't yet know about the client that the work needs (gaps, stale facts and conflicts in the client files and dossier), ranked by impact, with questions and who to ask. Use for "what don't we know", "what should we ask the client", "is the dossier up to date", or a request in GAP-CHECK mode. Not for interview guides for stakeholder research (use client-and-stakeholder-management) or gaps in the firm's own material (use knowledge-base-first).
 ---
 
 # Client gap check

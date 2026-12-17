@@ -1,6 +1,6 @@
 ---
 name: pricing-growth-and-product
-description: Pricing and commercial growth: value-based pricing, willingness to pay, price architecture and waterfalls, revenue management, sales force effectiveness, and product management (product sense, metrics, root-cause analysis of metric drops, PM frameworks). Use when the user is setting or reviewing prices, designing a pricing study, improving sales coverage or quotas, defining product metrics, or diagnosing why a metric dropped. Not for consulting fees (use proposals-and-commercials).
+description: Pricing and commercial growth, covering value-based pricing, willingness to pay, price architecture and waterfalls, revenue management, sales force effectiveness, and product management (product sense, metrics, root-cause analysis of metric drops, PM frameworks). Use when the user is setting or reviewing prices, designing a pricing study, improving sales coverage or quotas, defining product metrics, or diagnosing why a metric dropped. Not for consulting fees (use proposals-and-commercials).
 ---
 
 # Pricing, growth and product

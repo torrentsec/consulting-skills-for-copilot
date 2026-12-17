@@ -1,6 +1,6 @@
 ---
 name: proposals-and-commercials
-description: Drafts proposals, RFP responses, statements of work and pitch narratives, and handles engagement commercials: win themes, approach and phasing, team, outcomes, assumptions, pricing models, fee negotiation and scope-creep control. Use when the user is responding to an RFP, writing a proposal or SoW, shaping a pitch, pricing an engagement, or managing a change request. Not for internal status reporting (use steering-report-writer).
+description: Drafts proposals, RFP responses, statements of work and pitch narratives, and handles engagement commercials, covering win themes, approach and phasing, team, outcomes, assumptions, pricing models, fee negotiation and scope-creep control. Use when the user is responding to an RFP, writing a proposal or SoW, shaping a pitch, pricing an engagement, or managing a change request. Not for internal status reporting (use steering-report-writer).
 ---
 
 # Proposals and commercials

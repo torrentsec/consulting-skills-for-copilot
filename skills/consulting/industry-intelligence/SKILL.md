@@ -1,6 +1,6 @@
 ---
 name: industry-intelligence
-description: Sector primers: economics, KPIs, benchmarks, regulation and typical engagements in financial services, healthcare and life sciences, consumer and retail, energy and utilities, TMT, industrials, hospitality and travel, public sector and defence, real estate and infrastructure, and India. Use to get up to speed on an industry, sense-check sector benchmarks or form sector hypotheses. Not for checking a design against UK/EU financial regulation (use regulated-industry-lens).
+description: Sector primers covering economics, KPIs, benchmarks, regulation and typical engagements in financial services, healthcare and life sciences, consumer and retail, energy and utilities, TMT, industrials, hospitality and travel, public sector and defence, real estate and infrastructure, and India. Use to get up to speed on an industry, sense-check sector benchmarks or form sector hypotheses. Not for checking a design against UK/EU financial regulation (use regulated-industry-lens).
 ---
 
 # Industry intelligence

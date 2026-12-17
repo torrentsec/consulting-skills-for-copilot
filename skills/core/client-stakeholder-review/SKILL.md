@@ -1,6 +1,6 @@
 ---
 name: client-stakeholder-review
-description: Reads a deliverable as the client's own stakeholders would, using evidence from the client files. Covers one named stakeholder's likely objections, sensitivities and "so what for us" (CLIENT-REVIEW), or how each key stakeholder will react and what each needs to see (STAKEHOLDER-LENS). Use for "how will the CFO read this", "red-team this as the client", or MODE: CLIENT-REVIEW or STAKEHOLDER-LENS. Not for building a stakeholder map or comms plan (use client-and-stakeholder-management).
+description: Reads a deliverable as the client's own stakeholders would, using evidence from the client files. Covers one named stakeholder's likely objections, sensitivities and "so what for us" (CLIENT-REVIEW), or how each key stakeholder will react and what each needs to see (STAKEHOLDER-LENS). Use for "how will the CFO read this", "red-team this as the client", or a request in CLIENT-REVIEW or STAKEHOLDER-LENS mode. Not for building a stakeholder map or comms plan (use client-and-stakeholder-management).
 ---
 
 # Client stakeholder review

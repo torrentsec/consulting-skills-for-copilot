@@ -1,6 +1,6 @@
 ---
 name: client-context-brief
-description: Briefs the team on one client from the engagement's client files (the client SharePoint site and client dossier). Gives a one-page client context for a topic (BRIEF), or the client's glossary of terms, acronyms and words to avoid (GLOSSARY). Use for "brief me on the client", "what's the client's position on X", "client context for", "client glossary", or MODE: BRIEF or GLOSSARY. Not for sector primers (use industry-intelligence) or the firm's own material (use knowledge-base-first).
+description: Briefs the team on one client from the engagement's client files (the client SharePoint site and client dossier). Gives a one-page client context for a topic (BRIEF), or the client's glossary of terms, acronyms and words to avoid (GLOSSARY). Use for "brief me on the client", "what's the client's position on X", "client context for", "client glossary", or a request in BRIEF or GLOSSARY mode. Not for sector primers (use industry-intelligence) or the firm's own material (use knowledge-base-first).
 ---
 
 # Client context brief

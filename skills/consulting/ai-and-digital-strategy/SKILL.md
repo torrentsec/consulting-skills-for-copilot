@@ -1,6 +1,6 @@
 ---
 name: ai-and-digital-strategy
-description: AI, GenAI and digital strategy: use-case prioritisation, scaling past pilots, AI operating models and governance, human-AI team design, ML analytics, product thinking and MVPs, and technology vendor selection including build vs buy. Use when the user is shaping an AI or digital strategy, assessing use cases, designing AI governance, or selecting a technology vendor. Not for AI regulation in financial services (use regulated-industry-lens) or agile delivery coaching (use backlog-coach).
+description: AI, GenAI and digital strategy, covering use-case prioritisation, scaling past pilots, AI operating models and governance, human-AI team design, ML analytics, product thinking and MVPs, and technology vendor selection including build vs buy. Use when the user is shaping an AI or digital strategy, assessing use cases, designing AI governance, or selecting a technology vendor. Not for AI regulation in financial services (use regulated-industry-lens) or agile delivery coaching (use backlog-coach).
 ---
 
 # AI and digital strategy

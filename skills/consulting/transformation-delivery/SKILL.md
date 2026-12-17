@@ -1,6 +1,6 @@
 ---
 name: transformation-delivery
-description: Delivering large transformation programmes: programme architecture, transformation office and PMO, 100-day plans, governance, dependencies and benefits tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register, or planning implementation. Not for status reports (use steering-report-writer), agile operating models (use operating-model-designer) or coordinating our own engagement (use engagement-manager).
+description: Delivering large transformation programmes, covering programme architecture, transformation office and PMO, 100-day plans, governance, dependencies and benefits tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register, or planning implementation. Not for status reports (use steering-report-writer), agile operating models (use operating-model-designer) or coordinating our own engagement (use engagement-manager).
 ---
 
 # Transformation delivery

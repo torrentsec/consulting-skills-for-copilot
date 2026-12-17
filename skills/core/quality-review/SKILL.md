@@ -1,6 +1,6 @@
 ---
 name: quality-review
-description: Independently reviews a near-final deliverable (deck, report, proposal, model, email) before it leaves the team: answer first, every number sourced and adding up, labels present, nothing invented, confidentiality and specialist-review flags in place. Returns findings and a release verdict, not a rewrite. Use for "review this before it goes out", "check this deck", "red-team this". Not for rewriting a storyline (use executive-communication) or writing status reports (use steering-report-writer).
+description: Independently reviews a near-final deliverable (deck, report, proposal, model, email) before it leaves the team. Checks for the answer first, sourced numbers that add up, labels, nothing invented, and confidentiality and specialist-review flags. Returns findings and a release verdict, not a rewrite. Use for "review this before it goes out", "check this deck", "red-team this". Not for rewriting a storyline (use executive-communication) or writing status reports (use steering-report-writer).
 ---
 
 # Quality review

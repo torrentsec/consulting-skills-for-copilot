@@ -1,6 +1,6 @@
 ---
 name: case-interview-prep
-description: Case interview and consulting recruitment practice: case types and cheat sheets, structured case approach, worked practice cases, case banks, guesstimate drills, case math and exhibit drills, mock-interview facilitation and scoring, and fit or behavioural interview preparation. Use when the user is preparing for or running a consulting case interview, wants a practice case or guesstimate, or needs fit-interview stories. Not for real client problems (use problem-solving-and-structuring).
+description: Case interview and consulting recruitment practice, covering case types and cheat sheets, structured case approach, worked practice cases, case banks, guesstimate drills, case math and exhibit drills, mock-interview facilitation and scoring, and fit or behavioural interview preparation. Use when the user is preparing for or running a consulting case interview, wants a practice case or guesstimate, or needs fit-interview stories. Not for real client problems (use problem-solving-and-structuring).
 ---
 
 # Case interview prep
