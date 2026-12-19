@@ -1,6 +1,6 @@
 ---
 name: extras-case-interview-and-career
-description: Consulting recruitment and career development: practice cases and drills, guesstimates, mock-interview scoring, fit interview stories, career progression, learning habits, managing analysts and resilience. Use for case interview practice, recruiting preparation or consulting career questions. Optional: not part of the client-work layers.
+description: Consulting recruitment and career development, covering practice cases and drills, guesstimates, mock-interview scoring, fit interview stories, career progression, learning habits, managing analysts and resilience. Use for case interview practice, recruiting preparation or consulting career questions. Optional, not part of the client-work layers.
 ---
 
 # Extras pack: case interviews and consulting careers

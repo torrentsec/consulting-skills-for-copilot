@@ -1,6 +1,6 @@
 ---
 name: industry-cross-sector
-description: Sector primers for industries without their own pack yet: healthcare and life sciences, consumer and retail, energy and utilities, TMT, industrials, hospitality and travel, public sector and defence, real estate and infrastructure, plus Indian business houses and India sector primers. Use when the client is in one of these sectors or you need cross-sector benchmarks. Industry layer: add to the base packs and a specialty pack.
+description: Sector primers for industries without their own pack yet, covering healthcare and life sciences, consumer and retail, energy and utilities, TMT, industrials, hospitality and travel, public sector and defence, real estate and infrastructure, plus Indian business houses and India sector primers. Use when the client is in one of these sectors or you need cross-sector benchmarks. Industry layer; add to the base packs and a specialty pack.
 ---
 
 # Industry pack: cross-sector primers

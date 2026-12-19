@@ -1,6 +1,6 @@
 ---
 name: base-problem-solving-and-analysis
-description: Hypothesis-driven problem solving and analysis: framing the problem, MECE issue trees, frameworks, Day 1 answers, synthesis and recommendations, decisions under uncertainty, market sizing, unit economics, statistics, NPV, and interview or survey analysis. Use when the user brings a business problem, needs a structure or framework, wants numbers worked out or a market sized, or needs a recommendation. Part of the base layer every consultant agent should have.
+description: Hypothesis-driven problem solving and analysis, covering framing the problem, MECE issue trees, frameworks, Day 1 answers, synthesis and recommendations, decisions under uncertainty, market sizing, unit economics, statistics, NPV, and interview or survey analysis. Use when the user brings a business problem, needs a structure or framework, wants numbers worked out or a market sized, or needs a recommendation. Part of the base layer every consultant agent should have.
 ---
 
 # Base pack: problem solving and analysis

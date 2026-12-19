@@ -26,6 +26,7 @@ Collections: `core` (any consultant), `agile`, `consulting`. Each collection hol
 These are the strictest common limits across Microsoft Copilot, GitHub Copilot and Claude. GitHub checks them automatically on every pull request and shows any problem on the pull request page.
 
 - Frontmatter has exactly `name` and `description`.
+- The frontmatter must be plain YAML that every host can read. Write `description` on one line, without quotes or `>-`, and with no colon followed by a space (or ` #`) inside it, because strict YAML parsers reject that. Reword instead, using ", covering", brackets or a new sentence. The validator checks this.
 - `name`: 1–64 lowercase letters, digits and single hyphens; same as the folder name; unique in the repo.
 - `description`: up to 1,024 characters (aim for under 500). Say what the skill does, **when to use it** in the words people actually say, and when **not** to use it, naming the skill to use instead ("Not for … (use X)"). The validator warns if that clause is missing.
 - `SKILL.md` body under 20,000 characters and 500 lines. Put long material in `references/`.

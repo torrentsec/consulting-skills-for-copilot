@@ -1,6 +1,6 @@
 ---
 name: lead-client-sme
-description: The client's expert on the team, grounded in one client's engagement SharePoint site: one-page client briefs and the client glossary, rewriting generic drafts in the client's language and evidence with a client-specificity score, reading deliverables as named client stakeholders would, and finding gaps and questions for the client. Lead layer: for a Client SME agent, one per client; add to the base packs, not to specialist agents.
+description: The client's expert on the team, grounded in one client's engagement SharePoint site, covering one-page client briefs and the client glossary, rewriting generic drafts in the client's language and evidence with a client-specificity score, reading deliverables as named client stakeholders would, and finding gaps and questions for the client. Lead layer, for a Client SME agent, one per client; add to the base packs, not to specialist agents.
 ---
 
 # Lead pack: client SME

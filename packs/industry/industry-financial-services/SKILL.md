@@ -1,6 +1,6 @@
 ---
 name: industry-financial-services
-description: Financial services context: banking, insurance, asset management and payments economics, KPIs and benchmarks, plus a regulatory lens for stress-testing designs against UK and EU financial-services rules (SM&CR, Consumer Duty, operational resilience, DORA, outsourcing, model risk, EU AI Act). Use when the client is a bank, insurer, asset manager, payments firm or other financial institution. Industry layer: add to the base packs and a specialty pack.
+description: Financial services context, covering banking, insurance, asset management and payments economics, KPIs and benchmarks, plus a regulatory lens for stress-testing designs against UK and EU financial-services rules (SM&CR, Consumer Duty, operational resilience, DORA, outsourcing, model risk, EU AI Act). Use when the client is a bank, insurer, asset manager, payments firm or other financial institution. Industry layer; add to the base packs and a specialty pack.
 ---
 
 # Industry pack: financial services

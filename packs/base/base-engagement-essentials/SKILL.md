@@ -1,6 +1,6 @@
 ---
 name: base-engagement-essentials
-description: Core consulting engagement work: search the firm's own knowledge base first and cite it, write proposals, RFP responses and statements of work, price and protect scope, and write steering committee and status reports with honest RAG. Use for any request about firm material, a proposal, pitch, SoW, fees, change requests, a steerco pack or a status update. Part of the base layer every consultant agent should have.
+description: Core consulting engagement work. Searches the firm's own knowledge base first and cites it, writes proposals, RFP responses and statements of work, prices and protects scope, and writes steering committee and status reports with honest RAG. Use for any request about firm material, a proposal, pitch, SoW, fees, change requests, a steerco pack or a status update. Part of the base layer every consultant agent should have.
 ---
 
 # Base pack: engagement essentials
